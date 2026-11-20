@@ -29,6 +29,12 @@ Each project has its own detail page: video, overview, problem and solution, fea
 ## Status (2026-11-21)
 The website is BUILT and passed all 4 review rounds (see review-report.md). The client approved the Figma design on 2026-11-20. Stack: Next.js 16 (App Router, TypeScript) + Tailwind 4, Formspree, ready for Vercel. Lint, typecheck, 21 tests and build all pass.
 
+### Version control
+- GitHub: https://github.com/Priyadharshan-proz/vinsora-website (PRIVATE, branch main). First commit 2026-11-21.
+- Hand over to the client by adding them as a collaborator, or with GitHub Settings → Transfer.
+- The 4 old source projects (formerly `_repos/`) were moved to `my-saas\_old-project-repos` (outside this folder). They have no GitHub remote, so that folder may be the only copy.
+- Not in git (see .gitignore): node_modules, .next, .env*.local, review/shots, and the video tools' rebuildable output (`_tools/video/build*`, `stills`, `public`, `out`).
+
 ### Build files
 - `design-spec.md`: exact tokens, sizes and text from Figma (the build's source of truth). `project-brief.md`: stack and decisions. `build-summary.md`: everything built plus decision notes 1–36. `review-report.md`: review rounds 1–4. `README.md`: run, env, deploy, videos.
 - `design/`: full-size Figma screenshots of every frame, used for visual review.
