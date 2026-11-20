@@ -1,0 +1,76 @@
+[
+  {
+    "step": 1,
+    "file": "01-home.png",
+    "action": "start",
+    "clicked": null,
+    "caption": "Fully responsive on phones"
+  },
+  {
+    "step": 2,
+    "file": "02-menu.png",
+    "action": "click",
+    "clicked": {
+      "label": "Menu button",
+      "box": {
+        "x": 883,
+        "y": 43,
+        "w": 153,
+        "h": 86
+      }
+    },
+    "caption": "Tap Menu to open the navigation"
+  },
+  {
+    "step": 3,
+    "file": "03-programs.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Programs' in the menu",
+      "box": {
+        "x": 43,
+        "y": 306,
+        "w": 207,
+        "h": 61
+      }
+    },
+    "caption": "Browse training programs"
+  },
+  {
+    "step": 4,
+    "file": "04-programs-more.png",
+    "action": "scroll",
+    "clicked": null,
+    "caption": "Scroll through each program"
+  },
+  {
+    "step": 5,
+    "file": "05-menu-again.png",
+    "action": "click",
+    "clicked": {
+      "label": "Menu button",
+      "box": {
+        "x": 883,
+        "y": 43,
+        "w": 153,
+        "h": 86
+      }
+    },
+    "caption": "Open the menu again"
+  },
+  {
+    "step": 6,
+    "file": "06-plans.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Membership Plans' in the menu",
+      "box": {
+        "x": 43,
+        "y": 492,
+        "w": 393,
+        "h": 61
+      }
+    },
+    "caption": "Compare plans and join"
+  }
+]

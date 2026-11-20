@@ -1,0 +1,91 @@
+[
+  {
+    "step": 1,
+    "file": "01-hero.png",
+    "action": "start",
+    "clicked": null,
+    "caption": "A bold, cinematic homepage for a race circuit"
+  },
+  {
+    "step": 2,
+    "file": "02-track.png",
+    "action": "click",
+    "clicked": {
+      "label": "'The Track' in the menu",
+      "box": {
+        "x": 772,
+        "y": 40,
+        "w": 99,
+        "h": 37
+      }
+    },
+    "caption": "Click 'The Track' to see the circuit layout"
+  },
+  {
+    "step": 3,
+    "file": "03-experiences.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Experiences' in the menu",
+      "box": {
+        "x": 913,
+        "y": 40,
+        "w": 119,
+        "h": 37
+      }
+    },
+    "caption": "Browse driving experiences"
+  },
+  {
+    "step": 4,
+    "file": "04-events.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Events' in the menu",
+      "box": {
+        "x": 1075,
+        "y": 40,
+        "w": 65,
+        "h": 37
+      }
+    },
+    "caption": "Upcoming race weekends and events"
+  },
+  {
+    "step": 5,
+    "file": "05-about.png",
+    "action": "click",
+    "clicked": {
+      "label": "'About' in the menu",
+      "box": {
+        "x": 1183,
+        "y": 40,
+        "w": 60,
+        "h": 37
+      }
+    },
+    "caption": "The story behind the venue"
+  },
+  {
+    "step": 6,
+    "file": "06-gallery.png",
+    "action": "scroll",
+    "clicked": null,
+    "caption": "Scroll through the photo gallery"
+  },
+  {
+    "step": 7,
+    "file": "07-book.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Book Now' button",
+      "box": {
+        "x": 1598,
+        "y": 32,
+        "w": 173,
+        "h": 53
+      }
+    },
+    "caption": "Click 'Book Now' to plan a visit"
+  }
+]

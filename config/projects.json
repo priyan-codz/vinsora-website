@@ -1,0 +1,181 @@
+{
+  "types": [
+    { "key": "websites", "label": "Websites" },
+    { "key": "custom-software", "label": "Custom Software" },
+    { "key": "automation", "label": "Automation" },
+    { "key": "desktop-apps", "label": "Desktop Apps" },
+    { "key": "web-apps", "label": "Web Apps & Dashboards" },
+    { "key": "ui-ux", "label": "UI/UX" },
+    { "key": "maintenance", "label": "Maintenance & Support" }
+  ],
+  "projects": [
+    {
+      "slug": "invoice-system",
+      "title": "Invoice System",
+      "type": "desktop-apps",
+      "description": "Offline billing and inventory app for a motorbike service shop.",
+      "year": "2026",
+      "duration": "0:10",
+      "tint": "#36261F",
+      "videoReady": true,
+      "hasMobileVersions": true,
+      "liveUrl": null,
+      "placeholder": false,
+      "detail": {
+        "placeholder": false,
+        "platform": "Windows",
+        "summary": "A fully offline desktop app that handles billing, labour services and spare-parts stock for a motorbike service shop.",
+        "duration": "0:28",
+        "facts": {
+          "client": "Motorbike service shop (name kept private)",
+          "service": "Desktop Applications",
+          "timeline": null,
+          "platforms": "Windows (works offline)"
+        },
+        "problem": {
+          "title": "Billing and stock were tracked by hand",
+          "text": "Invoices were written manually and spare parts were counted on paper, which made checkout slow and stock levels hard to trust."
+        },
+        "solution": {
+          "title": "One offline app for invoices, services and stock",
+          "text": "We built a lightweight desktop app with React, Vite and Electron that runs fully offline, prints thermal or standard invoices, and keeps spare-parts stock up to date with every sale."
+        },
+        "features": [
+          { "title": "Sales dashboard", "text": "Revenue, invoice volume and low-stock warnings at a glance." },
+          { "title": "Fast invoicing", "text": "Customer vehicle details, automatic totals, and instant print or PDF." },
+          { "title": "Inventory control", "text": "Real-time spare-parts stock adjustments." },
+          { "title": "Labour services catalogue", "text": "Ready-made service items that speed up itemised billing." }
+        ],
+        "results": [],
+        "stack": ["React", "Vite", "Electron", "JavaScript"],
+        "screenshots": []
+      }
+    },
+    {
+      "slug": "ironforge",
+      "title": "IronForge Fitness",
+      "type": "websites",
+      "description": "A bold multi-page website for a modern gym.",
+      "year": "2026",
+      "duration": "0:10",
+      "tint": "#1F2A36",
+      "videoReady": true,
+      "hasMobileVersions": true,
+      "liveUrl": null,
+      "placeholder": false,
+      "detail": {
+        "placeholder": false,
+        "platform": "Web",
+        "summary": "A bold, responsive multi-page website for a modern gym, covering programs, trainers, membership plans and contact.",
+        "duration": "0:20",
+        "facts": {
+          "client": "IronForge Fitness",
+          "service": "Website Design & Development",
+          "timeline": null,
+          "platforms": "Web & mobile browsers"
+        },
+        "problem": {
+          "title": "The gym needed a site that matched its energy",
+          "text": "IronForge Fitness needed one place to show its programs, trainers and membership plans, and to turn visitors into new members."
+        },
+        "solution": {
+          "title": "A bold, fast multi-page website",
+          "text": "We designed and built a five-page website with a strong gym-focused look, clear calls to action and a mobile-friendly layout."
+        },
+        "features": [
+          { "title": "Programs & trainers", "text": "Training programs and trainer profiles, each on its own page." },
+          { "title": "Membership plans", "text": "Clear pricing and plan details that make joining easy." },
+          { "title": "Mobile-friendly navigation", "text": "Sticky navigation with a mobile menu." },
+          { "title": "Scroll animations", "text": "Reveal animations that bring each section to life." }
+        ],
+        "results": [],
+        "stack": ["HTML5", "CSS3", "JavaScript"],
+        "screenshots": []
+      }
+    },
+    {
+      "slug": "kari-motors",
+      "title": "Speedway Website",
+      "type": "websites",
+      "description": "A cinematic website redesign for a motorsport race circuit.",
+      "year": "2026",
+      "duration": "0:10",
+      "tint": "#33263A",
+      "videoReady": true,
+      "hasMobileVersions": true,
+      "liveUrl": null,
+      "placeholder": false,
+      "detail": {
+        "placeholder": false,
+        "platform": "Web",
+        "summary": "A cinematic, scroll-driven website redesign for a motorsport race circuit, with an interactive circuit map and experience booking.",
+        "duration": "0:23",
+        "facts": {
+          "client": "Motorsport race circuit (name kept private)",
+          "service": "Website Design & Development",
+          "timeline": null,
+          "platforms": "Web & mobile browsers"
+        },
+        "problem": {
+          "title": "The old site didn't capture the thrill of the track",
+          "text": "The circuit needed a website that shows the speed and atmosphere of race day and makes it easy to book track experiences."
+        },
+        "solution": {
+          "title": "A cinematic redesign built around speed",
+          "text": "We redesigned the site with React, Vite and Tailwind CSS. It has a full-screen hero, an interactive circuit map, events, experiences and a gallery, all leading to one clear booking call to action."
+        },
+        "features": [
+          { "title": "Interactive circuit map", "text": "Explore the track layout, start/finish straight and lap direction." },
+          { "title": "Events & experiences", "text": "Upcoming events and bookable track experiences in one place." },
+          { "title": "Race-day gallery", "text": "Full-width photos that show the atmosphere." },
+          { "title": "Booking calls to action", "text": "\"Book your experience\" buttons throughout the page." }
+        ],
+        "results": [],
+        "stack": ["React", "Vite", "Tailwind CSS", "JavaScript"],
+        "screenshots": []
+      }
+    },
+    {
+      "slug": "urbanbites",
+      "title": "UrbanBites Cafe",
+      "type": "websites",
+      "description": "A warm, responsive website for a city cafe.",
+      "year": "2026",
+      "duration": "0:10",
+      "tint": "#2B3A1F",
+      "videoReady": true,
+      "hasMobileVersions": true,
+      "liveUrl": null,
+      "placeholder": false,
+      "detail": {
+        "placeholder": false,
+        "platform": "Web",
+        "summary": "A warm, responsive multi-page website for a city cafe, with its menu, gallery and contact details.",
+        "duration": "0:20",
+        "facts": {
+          "client": "UrbanBites Cafe",
+          "service": "Website Design & Development",
+          "timeline": null,
+          "platforms": "Web & mobile browsers"
+        },
+        "problem": {
+          "title": "Customers couldn't find the cafe online",
+          "text": "Without a website, customers couldn't check the menu, see the space or find out how to get there before visiting."
+        },
+        "solution": {
+          "title": "A clean, welcoming cafe website",
+          "text": "We designed and built a five-page website (home, about, menu, gallery and contact) that is fast, easy to read on any phone and ready for search engines."
+        },
+        "features": [
+          { "title": "Online menu", "text": "The full menu on its own easy-to-read page." },
+          { "title": "Photo gallery", "text": "A gallery that shows the cafe's food and space." },
+          { "title": "Mobile-first layout", "text": "Clean, responsive pages that work on any screen." },
+          { "title": "Search-ready", "text": "A sitemap and robots.txt so search engines can find it." }
+        ],
+        "results": [],
+        "stack": ["HTML5", "CSS3", "JavaScript"],
+        "screenshots": []
+      }
+    }
+  ]
+}

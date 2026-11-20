@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Videos Review</title>
+<style>
+  body { margin: 0; background: #111; color: #f2f2f0; font-family: system-ui, sans-serif; padding: 24px; }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  h2 { margin: 40px 0 12px; font-size: 22px; color: #B6F23A; }
+  p { margin: 0 0 8px; color: #aaa; }
+  .row { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+  figure { margin: 0; }
+  figcaption { color: #ccc; font-weight: 600; margin-bottom: 8px; font-size: 14px; }
+  video { display: block; border-radius: 12px; background: #000; }
+  .wide video { width: min(560px, 100%); }
+  .tall video { width: 200px; }
+</style>
+</head>
+<body>
+  <h1>Project walkthrough videos</h1>
+  <p>Full walkthroughs have controls. Previews loop automatically like the website cards will.</p>
+  <div id="list"></div>
+  <script>
+    const projects = [['invoice-system', 'Invoice System'], ['kari-motors', 'Speedway Website (Kari Motors)'], ['ironforge', 'IronForge Fitness'], ['urbanbites', 'UrbanBites Cafe']];
+    const base = '../public/videos/projects/';
+    document.getElementById('list').innerHTML = projects.map(([slug, name]) => `
+      <h2>${name}</h2>
+      <div class="row">
+        <figure class="wide"><figcaption>Full · laptop</figcaption><video src="${base}${slug}/full.mp4" poster="${base}${slug}/poster.jpg" controls preload="none"></video></figure>
+        <figure class="tall"><figcaption>Full · phone</figcaption><video src="${base}${slug}/full-mobile.mp4" poster="${base}${slug}/poster-mobile.jpg" controls preload="none"></video></figure>
+        <figure class="wide"><figcaption>Preview loop · laptop</figcaption><video src="${base}${slug}/preview.mp4" poster="${base}${slug}/poster.jpg" autoplay muted loop playsinline></video></figure>
+        <figure class="tall"><figcaption>Preview loop · phone</figcaption><video src="${base}${slug}/preview-mobile.mp4" poster="${base}${slug}/poster-mobile.jpg" autoplay muted loop playsinline></video></figure>
+      </div>`).join('');
+  </script>
+</body>
+</html>

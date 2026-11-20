@@ -1,0 +1,120 @@
+[
+  {
+    "step": 1,
+    "file": "01-dashboard.png",
+    "clicked": null,
+    "action": "start"
+  },
+  {
+    "step": 2,
+    "file": "02-filter-pending.png",
+    "clicked": {
+      "label": "'Pending' filter",
+      "box": {
+        "x": 1578,
+        "y": 433,
+        "w": 97,
+        "h": 32
+      }
+    },
+    "action": "click"
+  },
+  {
+    "step": 3,
+    "file": "03-invoice-preview.png",
+    "clicked": {
+      "label": "'Print / View' icon on invoice #1002",
+      "box": {
+        "x": 1547,
+        "y": 604,
+        "w": 36,
+        "h": 36
+      }
+    },
+    "action": "click"
+  },
+  {
+    "step": 4,
+    "file": "04-invoice-view.png",
+    "clicked": {
+      "label": "'Invoice' toggle",
+      "box": {
+        "x": 958,
+        "y": 68,
+        "w": 84,
+        "h": 32
+      }
+    },
+    "action": "click"
+  },
+  {
+    "step": 5,
+    "file": "05-new-invoice.png",
+    "clicked": {
+      "label": "'Create Invoice' button",
+      "box": {
+        "x": 1524,
+        "y": 153,
+        "w": 172,
+        "h": 45
+      }
+    },
+    "action": "click"
+  },
+  {
+    "step": 6,
+    "file": "06-customer-details.png",
+    "clicked": {
+      "label": "Customer name field (typed sample details)",
+      "box": {
+        "x": 305,
+        "y": 349,
+        "w": 268,
+        "h": 40
+      }
+    },
+    "action": "type"
+  },
+  {
+    "step": 7,
+    "file": "07-garage-profile.png",
+    "clicked": {
+      "label": "'Garage Profile' button",
+      "box": {
+        "x": 1341,
+        "y": 153,
+        "w": 170,
+        "h": 45
+      }
+    },
+    "action": "click"
+  },
+  {
+    "step": 8,
+    "file": "08-inventory-parts.png",
+    "clicked": {
+      "label": "'Inventory' tab in header",
+      "box": {
+        "x": 1596,
+        "y": 32,
+        "w": 100,
+        "h": 21
+      }
+    },
+    "action": "click"
+  },
+  {
+    "step": 9,
+    "file": "09-inventory-services.png",
+    "clicked": {
+      "label": "'Services' tab",
+      "box": {
+        "x": 1439,
+        "y": 151,
+        "w": 102,
+        "h": 37
+      }
+    },
+    "action": "click"
+  }
+]

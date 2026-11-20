@@ -1,0 +1,84 @@
+[
+  {
+    "step": 1,
+    "file": "01-home.png",
+    "action": "start",
+    "clicked": null,
+    "caption": "A warm, inviting homepage for a city cafe"
+  },
+  {
+    "step": 2,
+    "file": "02-reservation.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Book a Table' button",
+      "box": {
+        "x": 1601,
+        "y": 36,
+        "w": 132,
+        "h": 43
+      }
+    },
+    "caption": "Click 'Book a Table' to reserve a spot"
+  },
+  {
+    "step": 3,
+    "file": "03-menu.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Menu' in the navigation",
+      "box": {
+        "x": 1172,
+        "y": 29,
+        "w": 54,
+        "h": 37
+      }
+    },
+    "caption": "Open the full menu"
+  },
+  {
+    "step": 4,
+    "file": "04-menu-pizza.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Pizza' tab",
+      "box": {
+        "x": 871,
+        "y": 899,
+        "w": 128,
+        "h": 60
+      }
+    },
+    "caption": "Filter dishes by category in one click"
+  },
+  {
+    "step": 5,
+    "file": "05-gallery.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Gallery' in the navigation",
+      "box": {
+        "x": 1369,
+        "y": 29,
+        "w": 68,
+        "h": 37
+      }
+    },
+    "caption": "Browse the photo gallery"
+  },
+  {
+    "step": 6,
+    "file": "06-contact.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Contact' in the navigation",
+      "box": {
+        "x": 1480,
+        "y": 29,
+        "w": 78,
+        "h": 37
+      }
+    },
+    "caption": "Find the cafe and get in touch"
+  }
+]

@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env*.local
+review/shots
+_tools/video/build*/
+_tools/video/stills/
+_tools/video/public/
+_tools/video/out/
+_tools/capture/sites/
+.vite/
+.DS_Store
+Thumbs.db

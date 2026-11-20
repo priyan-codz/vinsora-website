@@ -1,0 +1,84 @@
+[
+  {
+    "step": 1,
+    "file": "01-home.png",
+    "action": "start",
+    "clicked": null,
+    "caption": "Fully responsive on phones"
+  },
+  {
+    "step": 2,
+    "file": "02-nav.png",
+    "action": "click",
+    "clicked": {
+      "label": "Menu button",
+      "box": {
+        "x": 953,
+        "y": 95,
+        "w": 72,
+        "h": 48
+      }
+    },
+    "caption": "Tap the menu icon to navigate"
+  },
+  {
+    "step": 3,
+    "file": "03-menu.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Menu' in the navigation",
+      "box": {
+        "x": 627,
+        "y": 685,
+        "w": 130,
+        "h": 89
+      }
+    },
+    "caption": "Open the full menu"
+  },
+  {
+    "step": 4,
+    "file": "04-menu-pizza.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Pizza' tab",
+      "box": {
+        "x": 239,
+        "y": 1759,
+        "w": 265,
+        "h": 125
+      }
+    },
+    "caption": "Filter dishes by category"
+  },
+  {
+    "step": 5,
+    "file": "05-nav-again.png",
+    "action": "click",
+    "clicked": {
+      "label": "Menu button",
+      "box": {
+        "x": 953,
+        "y": 73,
+        "w": 72,
+        "h": 48
+      }
+    },
+    "caption": "Open the menu again"
+  },
+  {
+    "step": 6,
+    "file": "06-gallery.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Gallery' in the navigation",
+      "box": {
+        "x": 609,
+        "y": 976,
+        "w": 166,
+        "h": 89
+      }
+    },
+    "caption": "Browse the photo gallery"
+  }
+]

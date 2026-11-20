@@ -1,0 +1,57 @@
+{
+  "name": "VINSORA",
+  "logoText": "VINSORA",
+  "tagline": "Your trusted technology partner for growth.",
+  "seo": {
+    "title": "VINSORA | Websites, Software & Business Automation",
+    "description": "Your trusted technology partner for innovative, accessible and impactful digital solutions that shape a smarter, more connected future."
+  },
+  "location": {
+    "city": "Coimbatore",
+    "region": "Tamil Nadu, India",
+    "short": "Coimbatore, Tamil Nadu"
+  },
+  "contact": {
+    "phone": "+91 73396 63729",
+    "phoneLink": "tel:+917339663729",
+    "ownerEmail": "starlinegk@gmail.com",
+    "address": {
+      "lines": [
+        "SF No 164/4A, Site No 4",
+        "West Vinayaga Gardens, Malumichampatti",
+        "Coimbatore – 641050, Tamil Nadu"
+      ],
+      "full": "SF No 164/4A, Site No 4, West Vinayaga Gardens, Malumichampatti, Coimbatore – 641050, Tamil Nadu"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps?q=West+Vinayaga+Gardens,+Malumichampatti,+Coimbatore+641050,+Tamil+Nadu&output=embed",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/vigneshwaran0"
+    }
+  },
+  "about": [
+    "VINSORA is a technology-driven software development company focused on helping businesses grow through innovative digital solutions.",
+    "We specialize in building modern websites, custom business applications, and software solutions that simplify workflows, improve efficiency, and solve real-world business challenges.",
+    "Our approach combines technology, creativity, and practical problem-solving to deliver solutions that create meaningful value for businesses."
+  ],
+  "vision": "To become a trusted technology partner for businesses by creating innovative, accessible, and impactful digital solutions that shape a smarter and more connected future.",
+  "mission": [
+    "To empower businesses through technology by developing reliable software, modern digital experiences, and practical automation solutions.",
+    "We aim to understand real-world challenges, build meaningful solutions, and create long-term relationships with our clients."
+  ],
+  "values": [
+    { "title": "Innovation", "text": "Continuously exploring better ways to solve problems.", "icon": "lightbulb" },
+    { "title": "Integrity", "text": "Building trust through transparency and responsibility.", "icon": "shield-check" },
+    { "title": "Quality", "text": "Delivering reliable and user-friendly solutions.", "icon": "badge-check" },
+    { "title": "Collaboration", "text": "Growing together with our clients and team.", "icon": "users" },
+    { "title": "Continuous Learning", "text": "Adapting to emerging technologies.", "icon": "graduation-cap" }
+  ],
+  "services": [
+    { "slug": "websites", "title": "Website Design & Development", "description": "Fast, modern websites that look great and turn visitors into customers.", "icon": "globe" },
+    { "slug": "custom-software", "title": "Custom Software Development", "description": "Software built around the way your business actually works.", "icon": "code" },
+    { "slug": "automation", "title": "Business Automation", "description": "Automate repetitive tasks so your team can focus on what matters.", "icon": "zap" },
+    { "slug": "desktop-apps", "title": "Desktop Applications", "description": "Reliable desktop software for everyday business operations.", "icon": "monitor" },
+    { "slug": "web-apps", "title": "Web Applications & Dashboards", "description": "Online tools and live dashboards that put your data to work.", "icon": "layout-dashboard" },
+    { "slug": "ui-ux", "title": "UI/UX Design", "description": "Clear, user-friendly interfaces that people enjoy using.", "icon": "pen-tool" },
+    { "slug": "maintenance", "title": "Software Maintenance & Support", "description": "Updates, fixes and support that keep your software running smoothly.", "icon": "wrench" }
+  ]
+}

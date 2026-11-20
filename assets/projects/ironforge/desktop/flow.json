@@ -1,0 +1,76 @@
+[
+  {
+    "step": 1,
+    "file": "01-home.png",
+    "action": "start",
+    "clicked": null,
+    "caption": "A high-energy homepage for a modern gym"
+  },
+  {
+    "step": 2,
+    "file": "02-home-features.png",
+    "action": "scroll",
+    "clicked": null,
+    "caption": "Scroll to see why members choose IronForge"
+  },
+  {
+    "step": 3,
+    "file": "03-programs.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Programs' in the menu",
+      "box": {
+        "x": 1177,
+        "y": 26,
+        "w": 100,
+        "h": 29
+      }
+    },
+    "caption": "Click 'Programs' to browse training plans"
+  },
+  {
+    "step": 4,
+    "file": "04-trainers.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Trainers' in the menu",
+      "box": {
+        "x": 1300,
+        "y": 26,
+        "w": 84,
+        "h": 29
+      }
+    },
+    "caption": "Meet the coaching team"
+  },
+  {
+    "step": 5,
+    "file": "05-plans.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Membership Plans' in the menu",
+      "box": {
+        "x": 1408,
+        "y": 26,
+        "w": 189,
+        "h": 29
+      }
+    },
+    "caption": "Compare membership plans and prices"
+  },
+  {
+    "step": 6,
+    "file": "06-contact.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Contact' in the menu",
+      "box": {
+        "x": 1621,
+        "y": 26,
+        "w": 85,
+        "h": 29
+      }
+    },
+    "caption": "Find the gym and get in touch"
+  }
+]

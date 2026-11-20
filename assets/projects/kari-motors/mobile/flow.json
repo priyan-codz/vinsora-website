@@ -1,0 +1,60 @@
+[
+  {
+    "step": 1,
+    "file": "01-hero.png",
+    "action": "start",
+    "clicked": null,
+    "caption": "Fully responsive on phones"
+  },
+  {
+    "step": 2,
+    "file": "02-menu.png",
+    "action": "click",
+    "clicked": {
+      "label": "Menu button",
+      "box": {
+        "x": 925,
+        "y": 46,
+        "w": 111,
+        "h": 111
+      }
+    },
+    "caption": "Tap the menu to jump to any section"
+  },
+  {
+    "step": 3,
+    "file": "03-experiences.png",
+    "action": "click",
+    "clicked": {
+      "label": "'Experiences' in the menu",
+      "box": {
+        "x": 66,
+        "y": 418,
+        "w": 947,
+        "h": 114
+      }
+    },
+    "caption": "Browse driving experiences"
+  },
+  {
+    "step": 4,
+    "file": "04-track.png",
+    "action": "scroll",
+    "clicked": null,
+    "caption": "Scroll to see the circuit"
+  },
+  {
+    "step": 5,
+    "file": "05-events.png",
+    "action": "scroll",
+    "clicked": null,
+    "caption": "Upcoming race weekends and events"
+  },
+  {
+    "step": 6,
+    "file": "06-book.png",
+    "action": "scroll",
+    "clicked": null,
+    "caption": "Book an experience in one tap"
+  }
+]
