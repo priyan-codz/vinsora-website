@@ -1,0 +1,118 @@
+{
+  "desktop": [
+    {
+      "at": 0.3,
+      "text": "An offline desktop billing app for a motorbike service shop.",
+      "src": "assets/voice/56396a0dec.wav",
+      "dur": 3.357,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 4.3,
+      "text": "The dashboard shows revenue and unpaid balance.",
+      "src": "assets/voice/2328f927ee.wav",
+      "dur": 2.594,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 7.3,
+      "text": "One click filters the unpaid invoices.",
+      "src": "assets/voice/46a18e0de2.wav",
+      "dur": 2.173,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 11,
+      "text": "Any job opens as a print-ready invoice, with totals worked out automatically.",
+      "src": "assets/voice/0fdf9fc060.wav",
+      "dur": 4.558,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 16.8,
+      "text": "To bill a new job, just add the customer and vehicle details.",
+      "src": "assets/voice/58e726e1b9.wav",
+      "dur": 3.464,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 24.4,
+      "text": "Spare-parts stock and prices live in the inventory.",
+      "src": "assets/voice/d344284ce2.wav",
+      "dur": 2.887,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 28.3,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ],
+  "mobile": [
+    {
+      "at": 0.3,
+      "text": "An offline desktop billing app for a motorbike service shop.",
+      "src": "assets/voice/56396a0dec.wav",
+      "dur": 3.357,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 4.3,
+      "text": "The dashboard shows revenue and unpaid balance.",
+      "src": "assets/voice/2328f927ee.wav",
+      "dur": 2.594,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 7.3,
+      "text": "One click filters the unpaid invoices.",
+      "src": "assets/voice/46a18e0de2.wav",
+      "dur": 2.173,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 11,
+      "text": "Any job opens as a print-ready invoice, with totals worked out automatically.",
+      "src": "assets/voice/0fdf9fc060.wav",
+      "dur": 4.558,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 16.8,
+      "text": "To bill a new job, just add the customer and vehicle details.",
+      "src": "assets/voice/58e726e1b9.wav",
+      "dur": 3.464,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 24.4,
+      "text": "Spare-parts stock and prices live in the inventory.",
+      "src": "assets/voice/d344284ce2.wav",
+      "dur": 2.887,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 28.3,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ]
+}

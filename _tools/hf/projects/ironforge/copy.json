@@ -1,0 +1,10 @@
+{
+  "title": ["IronForge", "Fitness"],
+  "kind": "Gym website",
+  "line": "A bold site for a modern gym",
+  "captions": { "desktop": { "contact": "Members get in touch in one step" }, "mobile": {} },
+  "preview": {
+    "desktop": [{ "name": "home", "from": 1.0 }, { "name": "programs", "upto": 4.6 }],
+    "mobile": [{ "name": "home" }, { "name": "programs", "upto": 4.0 }]
+  }
+}

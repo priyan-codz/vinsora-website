@@ -1,0 +1,78 @@
+{
+  "desktop": [
+    {
+      "at": 0.3,
+      "text": "Urban Bites Cafe. A warm, five-page website for a city cafe.",
+      "src": "assets/voice/855f1f981a.wav",
+      "dur": 4.19,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 6.6,
+      "text": "The full menu has its own page, and one click filters it by category.",
+      "src": "assets/voice/8c0dd23007.wav",
+      "dur": 4.035,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 14.6,
+      "text": "A photo gallery shows off the food and the space.",
+      "src": "assets/voice/734bb7ebb1.wav",
+      "dur": 2.585,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 19.2,
+      "text": "And guests can request a table right from the homepage.",
+      "src": "assets/voice/aef95426bd.wav",
+      "dur": 2.936,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 24.3,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ],
+  "mobile": [
+    {
+      "at": 0.3,
+      "text": "Urban Bites Cafe. A warm cafe website built to work on any phone.",
+      "src": "assets/voice/040308b24d.wav",
+      "dur": 4.24,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 6.2,
+      "text": "Guests can open the menu and filter dishes with a single tap.",
+      "src": "assets/voice/f5b233bb59.wav",
+      "dur": 3.394,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 13.6,
+      "text": "Booking a table takes just a short form.",
+      "src": "assets/voice/d740c3ea0e.wav",
+      "dur": 2.31,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 18.7,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ]
+}

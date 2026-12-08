@@ -1,0 +1,86 @@
+{
+  "desktop": [
+    {
+      "at": 0.3,
+      "text": "Iron Forge Fitness. A bold, five-page website we built for a modern gym.",
+      "src": "assets/voice/2b313cab2b.wav",
+      "dur": 5.026,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 6.6,
+      "text": "Visitors can browse every training program on its own page.",
+      "src": "assets/voice/08384ef4ff.wav",
+      "dur": 3.313,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 11.2,
+      "text": "Trainer profiles introduce the coaching team.",
+      "src": "assets/voice/e09f4aba73.wav",
+      "dur": 2.503,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 15.6,
+      "text": "Membership plans sit side by side, with clear pricing that makes joining easy.",
+      "src": "assets/voice/70b5a224b5.wav",
+      "dur": 4.679,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 21.6,
+      "text": "Choosing a plan leads straight to the contact page.",
+      "src": "assets/voice/524aadeb8e.wav",
+      "dur": 2.597,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 25.3,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ],
+  "mobile": [
+    {
+      "at": 0.3,
+      "text": "Iron Forge Fitness. A bold gym website that works just as well on phones.",
+      "src": "assets/voice/0d21bf123b.wav",
+      "dur": 4.859,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 6.2,
+      "text": "A simple menu takes visitors to every training program.",
+      "src": "assets/voice/d657ced8a8.wav",
+      "dur": 3.221,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 11.8,
+      "text": "Membership plans and prices stay clear on any screen.",
+      "src": "assets/voice/ce6a71f7d6.wav",
+      "dur": 2.888,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 16.9,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ]
+}

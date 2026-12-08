@@ -4,8 +4,25 @@
     {
       "name": "video-review",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["--yes", "http-server@14.1.1", ".", "-p", "8090", "-c-1", "--silent"],
+      "runtimeArgs": [
+        "--yes",
+        "http-server@14.1.1",
+        ".",
+        "-p",
+        "8090",
+        "-c-1",
+        "--silent"
+      ],
       "port": 8090
+    },
+    {
+      "name": "site",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 3000
     }
   ]
 }

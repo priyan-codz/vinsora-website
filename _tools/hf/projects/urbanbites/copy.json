@@ -1,0 +1,10 @@
+{
+  "title": ["UrbanBites", "Cafe"],
+  "kind": "Cafe website",
+  "line": "A warm site for a city cafe",
+  "captions": { "desktop": {}, "mobile": {} },
+  "preview": {
+    "desktop": [{ "name": "home", "from": 2.4 }, { "name": "menu", "upto": 6.0 }],
+    "mobile": [{ "name": "home", "from": 2.0 }, { "name": "menu", "upto": 6.0 }]
+  }
+}

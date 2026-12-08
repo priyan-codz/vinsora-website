@@ -1,0 +1,40 @@
+{
+  "sfx": {
+    "click": [
+      {
+        "src": "assets/audio/click.mp3",
+        "peak": 0.073,
+        "dur": 0.37,
+        "volume": 1
+      },
+      {
+        "src": "assets/audio/click-b.mp3",
+        "peak": 0.068,
+        "dur": 0.35,
+        "volume": 0.95
+      }
+    ],
+    "whoosh": [
+      {
+        "src": "assets/audio/whoosh.mp3",
+        "peak": 0.162,
+        "dur": 0.58,
+        "volume": 0.45
+      },
+      {
+        "src": "assets/audio/whoosh-b.mp3",
+        "peak": 0.176,
+        "dur": 0.62,
+        "volume": 0.45
+      }
+    ],
+    "pop": [
+      {
+        "src": "assets/audio/pop.mp3",
+        "peak": 0.12,
+        "dur": 0.72,
+        "volume": 0.6
+      }
+    ]
+  }
+}

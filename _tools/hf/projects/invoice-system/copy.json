@@ -1,0 +1,11 @@
+{
+  "title": ["Invoice", "System"],
+  "kind": "Desktop billing app",
+  "line": "Offline billing for a bike service shop",
+  "portraitFromDesktop": true,
+  "captions": { "desktop": {}, "mobile": {} },
+  "preview": {
+    "desktop": [{ "name": "dashboard", "from": 3.6 }, { "name": "pending" }, { "name": "preview", "upto": 2.8 }],
+    "mobile": [{ "name": "dashboard", "from": 3.6 }, { "name": "pending" }, { "name": "preview", "upto": 2.8 }]
+  }
+}

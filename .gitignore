@@ -14,3 +14,15 @@ _tools/capture/sites/
 .vite/
 .DS_Store
 Thumbs.db
+_tools/hf/capture/frames/
+_tools/hf/projects/*/footage/
+_tools/hf/projects/*/full/
+_tools/hf/projects/*/mobile/
+_tools/hf/projects/*/preview/
+_tools/hf/projects/*/preview-mobile/
+_tools/hf/out/
+_tools/hf/*.mp4
+_tools/hf/shared/audio/
+_tools/hf/capture/projects/
+_tools/hf/.venv/
+_tools/hf/voice/

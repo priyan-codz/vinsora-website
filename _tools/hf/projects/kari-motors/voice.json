@@ -1,0 +1,78 @@
+{
+  "desktop": [
+    {
+      "at": 0.3,
+      "text": "A cinematic website redesign for a motorsport race circuit.",
+      "src": "assets/voice/90939a7db3.wav",
+      "dur": 3.515,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 6.4,
+      "text": "An interactive circuit map shows the full track layout.",
+      "src": "assets/voice/4ea65aac47.wav",
+      "dur": 2.863,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 11.4,
+      "text": "Visitors can explore every driving experience on offer.",
+      "src": "assets/voice/9ae670269c.wav",
+      "dur": 3.034,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 16.8,
+      "text": "Upcoming race weekends and events all sit in one place.",
+      "src": "assets/voice/3bdc6c697c.wav",
+      "dur": 3.277,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 21.8,
+      "text": "And every section leads to one clear booking button.",
+      "src": "assets/voice/e34a32e2ad.wav",
+      "dur": 2.636,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 26.1,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ],
+  "mobile": [
+    {
+      "at": 0.3,
+      "text": "A cinematic race circuit website, built to feel just as fast on phones.",
+      "src": "assets/voice/48d37a3c31.wav",
+      "dur": 4.238,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 6.2,
+      "text": "Visitors can browse experiences, see upcoming events, and head straight to booking.",
+      "src": "assets/voice/dd07a623c4.wav",
+      "dur": 4.669,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 15.3,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ]
+}
