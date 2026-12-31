@@ -30,7 +30,7 @@ Each project has its own detail page: video, overview, problem and solution, fea
 The website is BUILT and passed all 4 review rounds (see review-report.md). The client approved the Figma design on 2026-11-20. Stack: Next.js 16 (App Router, TypeScript) + Tailwind 4, Formspree, ready for Vercel. Lint, typecheck, 21 tests and build all pass.
 
 ### Version control
-- GitHub: https://github.com/priyan-codz/vinsora-website (PRIVATE), remote `origin`, chosen by the user on 2026-12-31. `main` holds the newest work (`remake-project-videos` was merged into it on 2026-12-31). The earlier copy is Priyadharshan-proz/vinsora-website, remote `old-origin`, no longer updated.
+- GitHub: https://github.com/priyan-codz/vinsora-website (PRIVATE), remote `origin`, chosen by the user on 2026-12-31. `main` holds the newest work (`remake-project-videos` and `light-theme` were merged into it on 2026-12-31). The earlier copy is Priyadharshan-proz/vinsora-website, remote `old-origin`, no longer updated.
 - Hand over to the client by adding them as a collaborator, or with GitHub Settings → Transfer.
 - The 4 old source projects (formerly `_repos/`) were moved to `my-saas\_old-project-repos` (outside this folder). They have no GitHub remote, so that folder may be the only copy.
 - Not in git (see .gitignore): node_modules, .next, .env*.local, review/shots, and the video tools' rebuildable output (`_tools/video/build*`, `stills`, `public`, `out`).
@@ -73,7 +73,7 @@ The website is BUILT and passed all 4 review rounds (see review-report.md). The 
 
 - 2026-12-31: at the user's request the hero pictures became a turning 3D stage (`HeroShowcase.tsx`, maths in `lib/showcase.ts`, CSS 3D only, no library). Four panels: Kollywood Games, UrbanBites, Speedway, IronForge, each with its phone version in front. It turns by itself, and can be dragged, swiped or stepped with the arrows. On phones it sits right under the headline. The user approved it on 2026-12-31: keep it.
 
-### Update 2026-12-31 (light theme, branch `light-theme`)
+### Update 2026-12-31 (light theme)
 - The user found the site too dark and asked for a simple, clean, eye-catching theme with all content kept. Every page is now light: white and #F2F2F0 backgrounds, ink text, lime as the only bright colour (game section, "Not sure what you need?" card, project page call to action). Only the video popup backdrop stays dark. Do not use lime text on white (it is unreadable).
 - Button variants are now `primary` (lime), `secondary` (outline) and `solid` (ink, for lime backgrounds). `onDark` and the Tag variants were removed. The desktop header is 83px, matching `scroll-padding-top`. `solution` green is #527c00 for contrast.
 - `Logo.tsx`: black wordmark, the O has a lime centre. No V square.
@@ -82,7 +82,7 @@ The website is BUILT and passed all 4 review rounds (see review-report.md). The 
 - Headings use Archivo, slightly wide (`font-heading` in `globals.css`: 112% width, weight 600), to match the wordmark. Body text stays Plus Jakarta Sans. Largest heading is `text-72`.
 - One grid for every section at desktop: 1200px wide, 24px gaps, split in halves, thirds or quarters. Two-part sections always start their right side on the middle line. New sections must follow this.
 - 3D display: the user disliked the lime turntable under it and asked for a stable, fixed frame that keeps the 3D effect. A grey rounded frame was tried and felt "cut in a square", so there is no box: the side websites fade out into the white page with a soft mask. It has no swaying and no mouse tilt. The panels only move when turning to the next website (every 4.5 s, or by drag, swipe or arrows). Do not bring back the lime disc or the sway.
-- The user approved this look on 2026-12-31 and asked to save it to GitHub (branch `light-theme`). The earlier dark design is commit `fc2dc67`.
+- The user approved this look on 2026-12-31, and it was merged into `main` at their request. The earlier dark design is commit `fc2dc67`.
 
 ### Still placeholders / to do before launch
 1. DONE 2026-11-21: phone "+91 73396 63729" (tel:+917339663729) and owner email starlinegk@gmail.com added to config/company.json. The site code doesn't use the email; Formspree delivers to the email its form is registered with.
