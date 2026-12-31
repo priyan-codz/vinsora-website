@@ -60,9 +60,25 @@
     },
     {
       "at": 6.2,
-      "text": "Visitors can browse experiences, see upcoming events, and head straight to booking.",
-      "src": "assets/voice/dd07a623c4.wav",
-      "dur": 4.669,
+      "text": "Visitors can browse every driving experience.",
+      "src": "assets/voice/c38b048a6e.wav",
+      "dur": 2.602,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 11.1,
+      "text": "Upcoming events come next.",
+      "src": "assets/voice/d3e28871b8.wav",
+      "dur": 1.44,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 13.3,
+      "text": "And booking is one tap away.",
+      "src": "assets/voice/b5ee94afab.wav",
+      "dur": 1.481,
       "speed": 1,
       "fits": true
     },

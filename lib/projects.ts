@@ -40,11 +40,13 @@ export type Project = {
   type: string;
   description: string;
   year: string;
+  status?: string;
   duration: string;
   tint: string;
   videoReady: boolean;
   hasMobileVersions: boolean;
   liveUrl: string | null;
+  storeUrl?: string;
   placeholder: boolean;
   detail: ProjectDetail;
 };
@@ -65,6 +67,10 @@ const config: ProjectsConfig = projectsJson;
 
 export const PROJECT_TYPES = config.types;
 export const PROJECTS = config.projects;
+
+export function getUsedProjectTypes(types: ProjectType[], projects: Project[]): ProjectType[] {
+  return types.filter((type) => projects.some((project) => project.type === type.key));
+}
 
 export function getProjectBySlug(slug: string): Project | undefined {
   return PROJECTS.find((project) => project.slug === slug);

@@ -23,3 +23,12 @@ export function getPhoneHref(contactHref = "#contact"): string {
   }
   return company.contact.phoneLink;
 }
+
+export function getWhatsAppHref(): string | null {
+  const digits = company.contact.whatsapp.replace(/\D/g, "");
+  if (digits === "") {
+    return null;
+  }
+  const message = `Hi ${company.name}, I'd like to talk about a project.`;
+  return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
+}

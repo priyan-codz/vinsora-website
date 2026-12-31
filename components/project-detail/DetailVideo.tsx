@@ -12,6 +12,10 @@ type DetailVideoProps = {
 export function DetailVideo({ project }: DetailVideoProps) {
   const media = getProjectMedia(project);
 
+  if (!media && project.status) {
+    return null;
+  }
+
   return (
     <section data-theme="dark" className="bg-ink">
       <Container className="pb-10 lg:pb-24">

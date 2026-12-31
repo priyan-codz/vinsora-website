@@ -1,0 +1,23 @@
+{
+  "title": "Privacy policy",
+  "updated": "31 December 2026",
+  "intro": "This page explains what happens to the details you send us through this website.",
+  "sections": [
+    {
+      "title": "What we collect",
+      "text": "When you use the request form, we receive your name, email address, phone number (if you add it), the service you choose and your project details."
+    },
+    {
+      "title": "How we use it",
+      "text": "We use your details to reply to you and to talk about your project. We don't sell them or use them for anything else."
+    },
+    {
+      "title": "Services that help run this website",
+      "text": "The request form is delivered to our email by Formspree, and the map on the contact section is provided by Google Maps. These services handle data under their own privacy policies."
+    },
+    {
+      "title": "Your choices",
+      "text": "You can ask us to show, correct or delete the details you sent. Call us and we'll take care of it."
+    }
+  ]
+}

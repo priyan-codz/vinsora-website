@@ -1,6 +1,6 @@
 #!/bin/sh
 HF="C:/Users/ramak/OneDrive/Desktop/my-saas/portfolio/_tools/hf"
-for p in ironforge urbanbites kari-motors invoice-system; do
+for p in ${PROJECTS:-kollywood-games ironforge urbanbites kari-motors invoice-system}; do
   I="$HF/out/$p"; O="$HF/out/web/$p"; mkdir -p "$O"
   for n in full full-mobile; do
     ffmpeg -y -loglevel error -i "$I/$n.mp4" -c:v libx264 -preset slow -crf 23 -maxrate 2500k -bufsize 5000k -pix_fmt yuv420p -af "volume=2.5dB,alimiter=limit=0.75:level=false" -c:a aac -b:a 96k -movflags +faststart "$O/$n.mp4"

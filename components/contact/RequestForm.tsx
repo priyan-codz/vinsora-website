@@ -149,7 +149,17 @@ export function RequestForm({ formId, serviceTitles, phoneDisplay }: RequestForm
           />
           <div className="flex flex-col gap-5 xl:flex-row xl:items-center xl:justify-between xl:gap-6">
             <p className="text-13 text-muted xl:max-w-privacy">
-              By sending, you agree to our privacy policy. We never share your details.
+              By sending, you agree to our{" "}
+              <a
+                href="/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-ink underline underline-offset-2"
+              >
+                privacy policy
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+              . We only use your details to reply to you.
             </p>
             <Button
               type="submit"

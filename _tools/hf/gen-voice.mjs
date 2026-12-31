@@ -7,8 +7,8 @@ const here = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z
 const CLI = 'C:/Users/ramak/.claude/skills/hyperframes/scripts/plugin-cli.mjs';
 const VOICE = 'af_heart';
 const LENGTHS = {
-  desktop: { 'invoice-system': 31.8, ironforge: 28.8, 'kari-motors': 29.6, urbanbites: 27.8 },
-  mobile: { 'invoice-system': 31.8, ironforge: 20.4, 'kari-motors': 18.8, urbanbites: 22.2 },
+  desktop: { 'kollywood-games': 27.6, 'invoice-system': 31.8, ironforge: 28.8, 'kari-motors': 29.6, urbanbites: 27.8 },
+  mobile: { 'kollywood-games': 23, 'invoice-system': 31.8, ironforge: 20.4, 'kari-motors': 18.8, urbanbites: 22.2 },
 };
 process.env.HYPERFRAMES_PYTHON = path.join(here, '.venv', 'Scripts', 'python.exe');
 fs.mkdirSync(path.join(here, 'voice'), { recursive: true });

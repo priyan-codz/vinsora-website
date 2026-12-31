@@ -65,7 +65,12 @@ for (const mode of modes) {
   fs.mkdirSync(outDir, { recursive: true });
   const ctx = await browser.newContext({ ...dev, reducedMotion: 'no-preference' });
   await ctx.addInitScript(initScript, { css: baseCss, replace: P.replace || [] });
+  for (const [dead, live] of Object.entries(P.images || {})) {
+    await ctx.route((u) => u.href.includes(dead), (route) => route.continue({ url: route.request().url().replace(dead, live) }));
+  }
   const page = await ctx.newPage();
+  page.on('response', (res) => { if (res.request().resourceType() === 'image' && res.status() >= 400) console.warn(`MISSING IMAGE ${res.status()} ${res.url()}`); });
+  page.on('requestfailed', (req) => { if (req.resourceType() === 'image' && !/ERR_ABORTED/.test(req.failure()?.errorText || '')) console.warn(`MISSING IMAGE ${req.failure()?.errorText} ${req.url()}`); });
   const cdp = await ctx.newCDPSession(page);
   if (P.setup) await P.setup(page, mode);
   const loc = (s) => (typeof s === 'string' ? page.locator(s) : s.role ? page.getByRole(s.role, { name: s.name, exact: s.exact ?? false }) : s.placeholder ? page.getByPlaceholder(s.placeholder) : s.title ? page.getByTitle(s.title) : page.locator(s.css)).filter({ visible: true }).nth(s.nth ?? 0);

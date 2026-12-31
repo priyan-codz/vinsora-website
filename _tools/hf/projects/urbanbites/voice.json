@@ -26,11 +26,11 @@
     },
     {
       "at": 19.2,
-      "text": "And guests can request a table right from the homepage.",
-      "src": "assets/voice/aef95426bd.wav",
-      "dur": 2.936,
+      "text": "And guests can book a table online.",
       "speed": 1,
-      "fits": true
+      "fits": true,
+      "src": "assets/voice/3941b6022a.wav",
+      "dur": 1.837
     },
     {
       "at": 24.3,

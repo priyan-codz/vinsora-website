@@ -13,10 +13,25 @@ export type CompanyService = {
   icon: string;
 };
 
+export type ParentCompany = {
+  name: string;
+  shortName: string;
+  url: string;
+  endorsement: string;
+  title: string;
+  text: string;
+  product: {
+    slug: string;
+    title: string;
+    text: string;
+  };
+};
+
 export type Company = {
   name: string;
   logoText: string;
   tagline: string;
+  parent: ParentCompany;
   location: {
     city: string;
     region: string;
@@ -29,6 +44,7 @@ export type Company = {
   contact: {
     phone: string;
     phoneLink: string;
+    whatsapp: string;
     ownerEmail: string;
     address: {
       lines: string[];

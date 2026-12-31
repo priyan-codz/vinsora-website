@@ -30,7 +30,7 @@ function Screenshots({ project }: DetailResultsProps) {
               alt={`${project.title} screenshot ${index + 1}`}
               fill
               sizes="(min-width: 1024px) 384px, 220px"
-              className="object-cover"
+              className="object-cover object-top"
             />
           </li>
         ))}
@@ -42,6 +42,10 @@ function Screenshots({ project }: DetailResultsProps) {
 export function DetailResults({ project }: DetailResultsProps) {
   const { results, stack, screenshots } = project.detail;
 
+  if (results.length + stack.length + screenshots.length === 0) {
+    return null;
+  }
+
   return (
     <section data-theme="light" className="bg-white py-16 lg:py-28">
       <Container className="flex flex-col gap-10 lg:gap-16">
@@ -52,16 +56,18 @@ export function DetailResults({ project }: DetailResultsProps) {
             ))}
           </div>
         )}
-        <div className="flex flex-col gap-4">
-          <Eyebrow>Tech stack</Eyebrow>
-          <ul className="flex flex-wrap gap-2">
-            {stack.map((item) => (
-              <li key={item}>
-                <Tag variant="light">{item}</Tag>
-              </li>
-            ))}
-          </ul>
-        </div>
+        {stack.length > 0 && (
+          <div className="flex flex-col gap-4">
+            <Eyebrow>Tech stack</Eyebrow>
+            <ul className="flex flex-wrap gap-2">
+              {stack.map((item) => (
+                <li key={item}>
+                  <Tag variant="light">{item}</Tag>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         {screenshots.length > 0 && <Screenshots project={project} />}
       </Container>
     </section>

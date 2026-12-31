@@ -1,0 +1,78 @@
+{
+  "desktop": [
+    {
+      "at": 0.3,
+      "text": "Kollywood Games. A free Tamil cinema quiz, live now on Google Play.",
+      "src": "assets/voice/46517957e0.wav",
+      "dur": 4.338,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 6.6,
+      "text": "Players look at an illustrated scene and guess the movie before time runs out.",
+      "src": "assets/voice/9f7a50df74.wav",
+      "dur": 4.306,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 14.2,
+      "text": "Every game helps fans climb their district leaderboard.",
+      "src": "assets/voice/240bcdc951.wav",
+      "dur": 2.81,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 19,
+      "text": "They can play online, with friends, or on a single phone.",
+      "src": "assets/voice/e51df4625c.wav",
+      "dur": 3.093,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 24.2,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ],
+  "mobile": [
+    {
+      "at": 0.3,
+      "text": "Kollywood Games. A free Tamil cinema quiz, live now on Google Play.",
+      "src": "assets/voice/46517957e0.wav",
+      "dur": 4.338,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 6.6,
+      "text": "Players look at an illustrated scene and guess the movie before time runs out.",
+      "src": "assets/voice/9f7a50df74.wav",
+      "dur": 4.306,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 14,
+      "text": "They can play online, with friends, or on a single phone.",
+      "src": "assets/voice/e51df4625c.wav",
+      "dur": 3.093,
+      "speed": 1,
+      "fits": true
+    },
+    {
+      "at": 19.6,
+      "text": "Want one like this? Start a project with Vinsora.",
+      "src": "assets/voice/567854f6bd.wav",
+      "dur": 2.685,
+      "speed": 1,
+      "fits": true
+    }
+  ]
+}

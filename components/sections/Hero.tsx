@@ -1,17 +1,10 @@
+import { HeroShowcase } from "@/components/sections/hero/HeroShowcase";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
-import { Stat } from "@/components/ui/Stat";
 import { company } from "@/lib/company";
 import { getSectionHref } from "@/lib/navigation";
 
 const TAGLINE_HIGHLIGHT = "for growth";
-
-const HIGHLIGHTS = [
-  { value: String(company.services.length), label: "Core services" },
-  { value: "End-to-end", label: "Design, build & support" },
-  { value: "1 team", label: "One point of contact" },
-  { value: company.location.city, label: company.location.region },
-];
 
 function Tagline({ text }: { text: string }) {
   const index = text.indexOf(TAGLINE_HIGHLIGHT);
@@ -29,31 +22,35 @@ function Tagline({ text }: { text: string }) {
 
 export function Hero() {
   return (
-    <section className="bg-ink">
-      <Container className="flex flex-col gap-7 pt-12 pb-14 lg:gap-10 lg:pt-28 lg:pb-24">
-        <h1 className="max-w-hero-title text-44 leading-104 font-extrabold text-white lg:text-80 lg:leading-102">
+    <section data-theme="dark" className="overflow-hidden bg-ink">
+      <Container className="grid gap-x-12 pt-10 pb-12 lg:grid-cols-2 lg:grid-rows-[auto_auto] lg:py-20">
+        <h1 className="text-44 leading-104 font-extrabold text-white lg:self-end lg:text-56 xl:text-80 xl:leading-102">
           <Tagline text={company.tagline} />
         </h1>
-        <p className="max-w-hero-lead text-16 leading-150 text-muted-dark lg:text-20 lg:leading-150 lg:tracking-normal">
-          {company.about[0]}
-        </p>
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:gap-4">
-          <Button href={getSectionHref("contact")} width="fullOnMobile">
-            Start a Project
-          </Button>
-          <Button href={getSectionHref("projects")} variant="onDark" width="fullOnMobile">
-            View Our Work
-          </Button>
+        <div className="-mx-5 mt-4 min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mx-0 lg:mt-0 lg:self-center">
+          <HeroShowcase />
         </div>
-        <div className="grid grid-cols-2 gap-6 border-t border-dark-3 pt-7 max-[359px]:gap-x-4 lg:grid-cols-4 lg:pt-10">
-          {HIGHLIGHTS.map((highlight) => (
-            <Stat
-              key={highlight.label}
-              value={highlight.value}
-              label={highlight.label}
-              size="hero"
-            />
-          ))}
+        <div className="mt-8 flex flex-col gap-7 lg:col-start-1 lg:row-start-2 lg:mt-9 lg:gap-9">
+          <p className="max-w-hero-lead text-16 leading-150 text-muted-dark lg:max-w-120 lg:text-20 lg:leading-150 lg:tracking-normal">
+            {company.about[0]}
+          </p>
+          <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:gap-4">
+            <Button href={getSectionHref("contact")} width="fullOnMobile">
+              Start a Project
+            </Button>
+            <Button href={getSectionHref("projects")} variant="onDark" width="fullOnMobile">
+              View Our Work
+            </Button>
+          </div>
+          <a
+            href={company.parent.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${company.parent.endorsement} (opens in a new tab)`}
+            className="self-start text-14 font-medium text-muted-dark underline underline-offset-4 lg:hidden"
+          >
+            {company.parent.endorsement}
+          </a>
         </div>
       </Container>
     </section>

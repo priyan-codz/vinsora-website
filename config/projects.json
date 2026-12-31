@@ -10,6 +10,51 @@
   ],
   "projects": [
     {
+      "slug": "kollywood-games",
+      "title": "Kollywood Games",
+      "type": "custom-software",
+      "description": "A free Tamil cinema quiz game, live on Google Play.",
+      "year": "2026",
+      "duration": "0:10",
+      "tint": "#1B1446",
+      "videoReady": true,
+      "hasMobileVersions": true,
+      "liveUrl": "https://kollywoodgames.com/",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.kollywoodgames.app",
+      "placeholder": false,
+      "detail": {
+        "placeholder": false,
+        "platform": "Android app",
+        "summary": "A free mobile quiz game for Tamil cinema fans: guess the movie from an illustrated scene, play friends or fans online, and climb your district leaderboard.",
+        "duration": "0:28",
+        "facts": {
+          "client": "Bilet Kollywood Games Private Limited, our parent company",
+          "service": "Custom Software Development",
+          "timeline": "On Google Play since December 2026",
+          "platforms": "Android, with iPhone to follow"
+        },
+        "problem": {
+          "title": "Movie debates had no scoreboard",
+          "text": "Tamil cinema fans love to argue over scenes, songs and favourite films. The idea was to turn that into a quick game that friends can play together and see who really knows their movies."
+        },
+        "solution": {
+          "title": "One scene, four options, fifteen seconds",
+          "text": "Enna Scene-uh shows an illustrated movie scene and four movie names. Players tap the right one before the timer runs out. A match is ten scenes, so it takes only a couple of minutes."
+        },
+        "features": [
+          { "title": "Live online matches", "text": "Play a fan near your rating, where the first correct tap wins." },
+          { "title": "Play with friends", "text": "Send a WhatsApp invite, and the match starts when they open it." },
+          { "title": "Bot and Pass & Play", "text": "Practise against a bot, or share one phone." },
+          { "title": "District leaderboards", "text": "Earn kTickets in every game and climb weekly and monthly boards." },
+          { "title": "Ranks", "text": "Climb from Bronze to Master, with a fresh race every three months." },
+          { "title": "Original scene art", "text": "Movie moments redrawn as illustrations made with AI." }
+        ],
+        "results": [],
+        "stack": [],
+        "screenshots": ["home.jpg", "match.jpg", "play-with-friends.jpg"]
+      }
+    },
+    {
       "slug": "invoice-system",
       "title": "Invoice System",
       "type": "desktop-apps",
@@ -174,6 +219,51 @@
         ],
         "results": [],
         "stack": ["HTML5", "CSS3", "JavaScript"],
+        "screenshots": []
+      }
+    },
+    {
+      "slug": "sirpi",
+      "title": "Sirpi",
+      "type": "ui-ux",
+      "description": "A Tamil-first app for local phone numbers, services and news.",
+      "year": "2026",
+      "status": "In progress",
+      "duration": "",
+      "tint": "#1F3A36",
+      "videoReady": false,
+      "hasMobileVersions": false,
+      "liveUrl": null,
+      "placeholder": false,
+      "detail": {
+        "placeholder": false,
+        "platform": "Mobile app",
+        "summary": "A Tamil-first mobile app that puts a trusted local directory, services and news in one place for Annur, Avinashi and Puliyampatti.",
+        "duration": "",
+        "facts": {
+          "client": "Publisher of a local telephone directory since 1998",
+          "service": "UI/UX Design",
+          "timeline": "Started December 2026, now in design",
+          "platforms": "Mobile app in Tamil and English"
+        },
+        "problem": {
+          "title": "A printed book can't keep up",
+          "text": "Sirpi has published a printed phone directory for over 25 years, but a book can't show today's news, new shops or changed numbers. An earlier app version was never properly launched or maintained."
+        },
+        "solution": {
+          "title": "The directory, as a simple app for all ages",
+          "text": "We are designing it with large Tamil text, few words, clear photo cards and simple lists, so older users can find a number quickly."
+        },
+        "features": [
+          { "title": "Local directory", "text": "Searchable shops, offices and emergency contacts." },
+          { "title": "Call and WhatsApp", "text": "Contact any listing in one tap." },
+          { "title": "Smart Home", "text": "Property, building materials and workers." },
+          { "title": "Common Service Centre", "text": "The documents needed for each service." },
+          { "title": "Tourism", "text": "Domestic and international trips." },
+          { "title": "News and shop ads", "text": "A local news board, with space for shops to advertise." }
+        ],
+        "results": [],
+        "stack": [],
         "screenshots": []
       }
     }

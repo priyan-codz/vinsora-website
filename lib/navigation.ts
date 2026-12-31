@@ -4,9 +4,9 @@ export type NavLink = {
 };
 
 const SECTION_LINKS = [
+  { label: "Projects", id: "projects" },
   { label: "About", id: "about" },
   { label: "Services", id: "services" },
-  { label: "Projects", id: "projects" },
   { label: "Contact", id: "contact" },
 ] as const;
 

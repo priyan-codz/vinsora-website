@@ -24,7 +24,7 @@ const VARIANT_CLASSES: Record<ButtonVariant, { root: string; hover: string; badg
   onDark: {
     root: "my-[1.5px] text-white ring-[1.5px] ring-white",
     hover: "",
-    badge: "bg-accent text-ink",
+    badge: "bg-white text-ink",
   },
 };
 

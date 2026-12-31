@@ -2,7 +2,15 @@ import { ValuesRow } from "@/components/sections/about/ValuesRow";
 import { VisionMission } from "@/components/sections/about/VisionMission";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { Stat } from "@/components/ui/Stat";
 import { company } from "@/lib/company";
+
+const HIGHLIGHTS = [
+  { value: String(company.services.length), label: "Core services" },
+  { value: "End-to-end", label: "Design, build & support" },
+  { value: "1 team", label: "One point of contact" },
+  { value: company.location.city, label: company.location.region },
+];
 
 export function About() {
   const [lead, ...paragraphs] = company.about;
@@ -24,6 +32,17 @@ export function About() {
               </p>
             ))}
           </div>
+        </div>
+        <div className="grid grid-cols-2 gap-6 border-y border-border py-7 max-[359px]:gap-x-4 lg:grid-cols-4 lg:py-10">
+          {HIGHLIGHTS.map((highlight) => (
+            <Stat
+              key={highlight.label}
+              value={highlight.value}
+              label={highlight.label}
+              theme="light"
+              size="hero"
+            />
+          ))}
         </div>
         <VisionMission />
         <ValuesRow />

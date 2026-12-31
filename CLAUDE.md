@@ -54,10 +54,29 @@ The website is BUILT and passed all 4 review rounds (see review-report.md). The 
 - No favicon for now. White hover on nav links kept. `location` field added to company.json.
 - 2026-11-21: removed the hero pill ("● Websites · Software · Business Automation") because the user felt it looked like generic AI-template styling. Also removed the repeated small capital labels above the homepage headings (ABOUT US, SERVICES, OUR PROJECTS, START A PROJECT). Kept the labels inside cards (Our vision / mission / values) and on project pages. Avoid adding template-style badges or pills like this again; ask first.
 
+### Update 2026-12-31 (review and must-fix)
+- Project filters now show only types that have at least one project (`getUsedProjectTypes` in `lib/projects.ts`).
+- Privacy page added at /privacy (text in `config/privacy.json`, a draft for the user to approve). The form and footer link to it. The unlinked "Terms" text was removed from the footer.
+- Sirpi added as a project with `"status": "In progress"`. A project with a status and no video shows its name instead of a play button, and has no video section. The client's personal name, the exact platform and the tools are left out until the user confirms them.
+- IronForge and UrbanBites were re-recorded because their photos had failed to load. Capture configs can now list `images: { deadPhotoId: livePhotoId }`, and `record.mjs` prints MISSING IMAGE when a photo fails: check for that before rendering. The 4 dead Unsplash photos are swapped only in the recordings, not in the old source projects. The fixed videos were published to the site on 2026-12-31 (covers taken at 1.45 s and 3.2 s, set by hand after `encode-web.sh`, because its default 2.4 s lands mid-scroll).
+- Open question: `DetailCta.tsx` promises "a fixed quote within one business day". The user has not confirmed this.
+
+### Update 2026-12-31 (parent company and Kollywood Games)
+- VINSORA is a service company under **Bilet Kollywood Games Private Limited** (kollywoodgames.com). Text and links live in `parent` in `config/company.json`. Shown in the desktop header, the mobile hero, the "Part of Bilet Kollywood Games." homepage section (`ParentCompany.tsx`, which also promotes the game) and the footer.
+- Kollywood Games is the first project (the user wants it first) and is live on Google Play. Projects can now have a `storeUrl`, which adds a "Get it on Google Play" button. It is typed as Custom Software because there is no mobile app service.
+- Its video is recorded from the live site kollywoodgames.com. `PROJECTS=<slug>` limits `render-all.sh` and `encode-web.sh` to one project. `captionRight` in copy.json moves a caption to the right side.
+- The user confirmed on 2026-12-31 that VINSORA's own team built the Kollywood Games app, so "What we built" stays. The exact parent company wording is still not confirmed.
+
+- Four other homepage designs were tried on 2026-12-31 and the user rejected all of them, then decided to keep the current design. The drafts were removed. Do not redesign the homepage unless asked.
+
+- 2026-12-31: the user asked for the VINSORA name in the header to be styled, without the lime "V" square. `Logo.tsx` is now a drawn wordmark (lime last letter). The hero shows the Kollywood Games website with its phone app, plus UrbanBites. The Invoice System picture ("Gearhead Auto Services") was removed from the hero because the user does not like it. The project videos still end with the old V logo.
+
+- 2026-12-31: at the user's request the hero pictures became a turning 3D stage (`HeroShowcase.tsx`, maths in `lib/showcase.ts`, CSS 3D only, no library). Four panels: Kollywood Games, UrbanBites, Speedway, IronForge, each with its phone version in front. It turns by itself, and can be dragged, swiped or stepped with the arrows. On phones it sits right under the headline. The user approved it on 2026-12-31: keep it.
+
 ### Still placeholders / to do before launch
 1. DONE 2026-11-21: phone "+91 73396 63729" (tel:+917339663729) and owner email starlinegk@gmail.com added to config/company.json. The site code doesn't use the email; Formspree delivers to the email its form is registered with.
 2. Formspree: create a form with the owner email (starlinegk@gmail.com), then put its ID in `.env.local` and in Vercel env vars as NEXT_PUBLIC_FORMSPREE_ID. Not done yet, so the form shows its error state until then.
-3. Optional: live URLs (`liveUrl`), screenshots, results and timelines for projects, a favicon, and real Privacy/Terms pages (currently plain text).
+3. Optional: live URLs (`liveUrl`), screenshots, results and timelines for projects, a favicon, and a Terms page.
 4. Ironforge/kari-motors/urbanbites videos were made by the video workflow. Any new project = a folder of videos plus a config entry.
 
 ### Run locally

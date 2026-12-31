@@ -5,7 +5,7 @@ import { Icon } from "@/components/ui/Icon";
 import { Logo } from "@/components/ui/Logo";
 import { company } from "@/lib/company";
 import { getNavLinks, getSectionHref } from "@/lib/navigation";
-import { getPhoneDisplay, getPhoneHref } from "@/lib/phone";
+import { getPhoneDisplay, getPhoneHref, getWhatsAppHref } from "@/lib/phone";
 
 type HeaderProps = {
   anchorBase?: string;
@@ -16,11 +16,23 @@ export function Header({ anchorBase = "" }: HeaderProps) {
   const contactHref = getSectionHref("contact", anchorBase);
   const phoneDisplay = getPhoneDisplay();
   const phoneHref = getPhoneHref(contactHref);
+  const whatsAppHref = getWhatsAppHref();
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/8 bg-ink">
       <Container className="flex items-center justify-between py-3 lg:py-4.5">
-        <Logo />
+        <div className="flex flex-col gap-2">
+          <Logo />
+          <a
+            href={company.parent.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${company.parent.endorsement} (opens in a new tab)`}
+            className="hidden text-12 leading-120 font-medium text-muted-dark transition-colors hover:text-white lg:block"
+          >
+            {company.parent.endorsement}
+          </a>
+        </div>
         <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center gap-10">
             {navLinks.map((link) => (
@@ -42,6 +54,17 @@ export function Header({ anchorBase = "" }: HeaderProps) {
           <Button href={contactHref}>Start a Project</Button>
         </div>
         <div className="flex items-center gap-2.5 lg:hidden">
+          {whatsAppHref && (
+            <a
+              href={whatsAppHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp us (opens in a new tab)"
+              className="grid size-11 place-items-center rounded-full border border-line-dark text-white max-[359px]:hidden"
+            >
+              <Icon name="whatsapp" size={20} />
+            </a>
+          )}
           <a
             href={phoneHref}
             aria-label={`Call ${phoneDisplay}`}
@@ -54,6 +77,7 @@ export function Header({ anchorBase = "" }: HeaderProps) {
             contactHref={contactHref}
             phoneDisplay={phoneDisplay}
             phoneHref={phoneHref}
+            whatsAppHref={whatsAppHref}
             locationLabel={company.location.short}
           />
         </div>

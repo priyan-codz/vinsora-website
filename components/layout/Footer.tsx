@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { Container } from "@/components/ui/Container";
 import { LinkedInBadge } from "@/components/ui/LinkedInBadge";
@@ -78,12 +79,22 @@ export function Footer({ anchorBase = "" }: FooterProps) {
           </div>
         </div>
         <div className="flex flex-col gap-2 border-t border-dark-3 pt-5 text-13 text-muted-dark lg:flex-row lg:justify-between lg:pt-6 lg:text-14">
-          <p>{`© ${COPYRIGHT_YEAR} ${company.name}. All rights reserved.`}</p>
-          <p className="flex gap-2">
-            <span>Privacy Policy</span>
-            <span aria-hidden="true">·</span>
-            <span>Terms</span>
+          <p>
+            {`© ${COPYRIGHT_YEAR} ${company.name}. All rights reserved. Part of `}
+            <a
+              href={company.parent.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2 hover:text-white"
+            >
+              {company.parent.name}
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+            .
           </p>
+          <Link href="/privacy" className="self-start py-1 hover:text-white">
+            Privacy Policy
+          </Link>
         </div>
       </Container>
     </footer>

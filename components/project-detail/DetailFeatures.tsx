@@ -4,17 +4,22 @@ import type { ProjectFeature } from "@/lib/projects";
 
 type DetailFeaturesProps = {
   features: ProjectFeature[];
+  isInProgress: boolean;
 };
 
 function formatFeatureNumber(index: number): string {
   return String(index + 1).padStart(2, "0");
 }
 
-export function DetailFeatures({ features }: DetailFeaturesProps) {
+export function DetailFeatures({ features, isInProgress }: DetailFeaturesProps) {
   return (
     <section data-theme="light" className="bg-surface py-16 lg:py-28">
       <Container className="flex flex-col gap-6 lg:gap-10">
-        <SectionHeading eyebrow="Key features" title="What we built" eyebrowTone="mutedOnSurface" />
+        <SectionHeading
+          eyebrow="Key features"
+          title={isInProgress ? "What we're building" : "What we built"}
+          eyebrowTone="mutedOnSurface"
+        />
         <ol className="grid gap-3 lg:grid-cols-2 lg:gap-6">
           {features.map((feature, index) => (
             <li
@@ -23,7 +28,7 @@ export function DetailFeatures({ features }: DetailFeaturesProps) {
             >
               <span
                 aria-hidden="true"
-                className="grid size-8 place-items-center rounded-badge bg-accent text-13 font-extrabold text-ink"
+                className="grid size-8 place-items-center rounded-badge bg-surface text-13 font-extrabold text-ink"
               >
                 {formatFeatureNumber(index)}
               </span>

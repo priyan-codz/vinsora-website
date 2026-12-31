@@ -15,7 +15,7 @@ export function ServiceCtaTile() {
     >
       <span
         aria-hidden="true"
-        className="hidden size-12 place-items-center rounded-full bg-accent text-ink lg:grid"
+        className="hidden size-12 place-items-center rounded-full bg-dark-3 text-white lg:grid"
       >
         <Icon name="phone" />
       </span>

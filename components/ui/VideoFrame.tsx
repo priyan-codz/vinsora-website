@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Icon } from "@/components/ui/Icon";
 
-export type PlayButtonMode = "always" | "reducedMotionOnly";
+export type PlayButtonMode = "always" | "reducedMotionOnly" | "never";
 export type VideoFrameSize = "video" | "card";
 
 const SIZE_CLASSES: Record<VideoFrameSize, string> = {
@@ -61,14 +61,16 @@ export function VideoFrame({
     >
       {poster && <PosterLayer src={poster} />}
       {children}
-      <span
-        aria-hidden="true"
-        className={`absolute inset-0 grid place-items-center ${playVisibility}`.trim()}
-      >
-        <span className="grid size-14 place-items-center rounded-full bg-accent text-ink">
-          <Icon name="play" className="translate-x-0.5" />
+      {playButton !== "never" && (
+        <span
+          aria-hidden="true"
+          className={`absolute inset-0 grid place-items-center ${playVisibility}`.trim()}
+        >
+          <span className="grid size-14 place-items-center rounded-full bg-accent text-ink">
+            <Icon name="play" className="translate-x-0.5" />
+          </span>
         </span>
-      </span>
+      )}
       {caption && <Chip className="top-3 left-3 bg-black/45 text-11">{caption}</Chip>}
       {duration && <Chip className="right-3 bottom-3 bg-black/60 text-12">{duration}</Chip>}
     </span>

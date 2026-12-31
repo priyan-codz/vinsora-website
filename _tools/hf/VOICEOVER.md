@@ -3,6 +3,23 @@
 Voice: Kokoro local, female, warm (af_heart). Each line starts at the time shown, when that step appears on screen.
 Previews stay silent. The phone versions use the shorter scripts.
 
+## Kollywood Games, desktop (27.6 s)
+| Start | Screen | Line |
+|---|---|---|
+| 0.3 | Title | Kollywood Games. A free Tamil cinema quiz, live now on Google Play. |
+| 6.6 | Quiz | Players look at an illustrated scene and guess the movie before time runs out. |
+| 14.2 | Leaderboards | Every game helps fans climb their district leaderboard. |
+| 19.0 | App screens | They can play online, with friends, or on a single phone. |
+| 24.2 | End card | Want one like this? Start a project with VINSORA. |
+
+## Kollywood Games, phone (23.0 s)
+| Start | Screen | Line |
+|---|---|---|
+| 0.3 | Title | Kollywood Games. A free Tamil cinema quiz, live now on Google Play. |
+| 6.6 | Quiz | Players look at an illustrated scene and guess the movie before time runs out. |
+| 14.0 | App screens | They can play online, with friends, or on a single phone. |
+| 19.6 | End card | Want one like this? Start a project with VINSORA. |
+
 ## Invoice System (desktop and phone, 31.8 s)
 | Start | Screen | Line |
 |---|---|---|
@@ -46,7 +63,9 @@ Previews stay silent. The phone versions use the shorter scripts.
 | Start | Screen | Line |
 |---|---|---|
 | 0.3 | Title | A cinematic race circuit website, built to feel just as fast on phones. |
-| 6.2 | Experiences | Visitors can browse experiences, see upcoming events, and head straight to booking. |
+| 6.2 | Experiences | Visitors can browse every driving experience. |
+| 11.1 | Events | Upcoming events come next. |
+| 13.3 | Book | And booking is one tap away. |
 | 15.3 | End card | Want one like this? Start a project with VINSORA. |
 
 ## UrbanBites Cafe, desktop (27.8 s)
@@ -55,7 +74,7 @@ Previews stay silent. The phone versions use the shorter scripts.
 | 0.3 | Title | UrbanBites Cafe. A warm, five-page website for a city cafe. |
 | 6.6 | Menu | The full menu has its own page, and one click filters it by category. |
 | 14.6 | Gallery | A photo gallery shows off the food and the space. |
-| 19.2 | Book a table | And guests can request a table right from the homepage. |
+| 19.2 | Book a table | And guests can book a table online. |
 | 24.3 | End card | Want one like this? Start a project with VINSORA. |
 
 ## UrbanBites Cafe, phone (22.2 s)

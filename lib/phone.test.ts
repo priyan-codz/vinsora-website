@@ -1,8 +1,10 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-async function loadPhoneWith(phone: string, phoneLink: string) {
+async function loadPhoneWith(phone: string, phoneLink: string, whatsapp = "") {
   vi.resetModules();
-  vi.doMock("@/lib/company", () => ({ company: { contact: { phone, phoneLink } } }));
+  vi.doMock("@/lib/company", () => ({
+    company: { name: "VINSORA", contact: { phone, phoneLink, whatsapp } },
+  }));
   return import("@/lib/phone");
 }
 
@@ -30,5 +32,17 @@ describe("phone helper", () => {
   it("uses phoneLink when it is set", async () => {
     const phone = await loadPhoneWith("+91 98765 43210", "tel:+919876543210");
     expect(phone.getPhoneHref("/#contact")).toBe("tel:+919876543210");
+  });
+
+  it("builds a WhatsApp link with a ready-made message", async () => {
+    const phone = await loadPhoneWith("", "", "+91 98765 43210");
+    const url = new URL(phone.getWhatsAppHref() ?? "");
+    expect(url.origin + url.pathname).toBe("https://wa.me/919876543210");
+    expect(url.searchParams.get("text")).toBe("Hi VINSORA, I'd like to talk about a project.");
+  });
+
+  it("returns no WhatsApp link when the number is empty", async () => {
+    const phone = await loadPhoneWith("", "");
+    expect(phone.getWhatsAppHref()).toBeNull();
   });
 });

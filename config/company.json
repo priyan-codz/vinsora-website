@@ -6,6 +6,19 @@
     "title": "VINSORA | Websites, Software & Business Automation",
     "description": "Your trusted technology partner for innovative, accessible and impactful digital solutions that shape a smarter, more connected future."
   },
+  "parent": {
+    "name": "Bilet Kollywood Games Private Limited",
+    "shortName": "Bilet Kollywood Games",
+    "url": "https://kollywoodgames.com/",
+    "endorsement": "A Bilet Kollywood Games company",
+    "title": "Part of Bilet Kollywood Games.",
+    "text": "VINSORA is the technology services company of Bilet Kollywood Games Private Limited, the Coimbatore startup behind the Kollywood Games app.",
+    "product": {
+      "slug": "kollywood-games",
+      "title": "Play Kollywood Games",
+      "text": "How well do you know Tamil cinema? Guess the movie from an illustrated scene, challenge a friend and climb your district leaderboard. Free on Google Play for Android, for players aged 13 and above."
+    }
+  },
   "location": {
     "city": "Coimbatore",
     "region": "Tamil Nadu, India",
@@ -14,6 +27,7 @@
   "contact": {
     "phone": "+91 73396 63729",
     "phoneLink": "tel:+917339663729",
+    "whatsapp": "+91 73396 63729",
     "ownerEmail": "starlinegk@gmail.com",
     "address": {
       "lines": [

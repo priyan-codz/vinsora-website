@@ -1,0 +1,11 @@
+{
+  "title": ["Kollywood", "Games"],
+  "kind": "Mobile quiz game",
+  "line": "One scene. Guess the movie.",
+  "captionRight": ["game"],
+  "captions": { "desktop": {}, "mobile": {} },
+  "preview": {
+    "desktop": [{ "name": "home", "from": 2.4 }, { "name": "game", "upto": 6.2 }],
+    "mobile": [{ "name": "home", "from": 2.4 }, { "name": "game", "upto": 6.2 }]
+  }
+}

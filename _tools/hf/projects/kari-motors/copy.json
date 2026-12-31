@@ -1,10 +1,35 @@
 {
-  "title": ["Speedway", "Website"],
+  "title": [
+    "Speedway",
+    "Website"
+  ],
   "kind": "Race circuit website",
   "line": "A cinematic site for a race track",
-  "captions": { "desktop": {}, "mobile": {} },
+  "captions": {
+    "desktop": {},
+    "mobile": {
+      "experiences": "Experiences, events and booking"
+    }
+  },
   "preview": {
-    "desktop": [{ "name": "hero", "from": 1.2 }, { "name": "track" }],
-    "mobile": [{ "name": "hero", "from": 2.0 }, { "name": "experiences", "upto": 6.0 }]
+    "desktop": [
+      {
+        "name": "hero",
+        "from": 1.2
+      },
+      {
+        "name": "track"
+      }
+    ],
+    "mobile": [
+      {
+        "name": "hero",
+        "from": 2
+      },
+      {
+        "name": "experiences",
+        "upto": 6
+      }
+    ]
   }
 }

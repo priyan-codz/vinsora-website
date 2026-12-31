@@ -51,7 +51,10 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         <DetailHero project={project} />
         <DetailVideo project={project} />
         <DetailOverview project={project} />
-        <DetailFeatures features={project.detail.features} />
+        <DetailFeatures
+          features={project.detail.features}
+          isInProgress={project.status !== undefined}
+        />
         <DetailResults project={project} />
         <DetailCta />
       </main>

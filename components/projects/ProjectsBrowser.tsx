@@ -43,7 +43,9 @@ function FilterChip({
   isActive: boolean;
   onClick: () => void;
 }) {
-  const stateClasses = isActive ? "border-ink bg-ink text-white" : "border-border text-ink";
+  const stateClasses = isActive
+    ? "border-ink bg-ink text-white"
+    : "border-border bg-white text-ink";
 
   return (
     <button
@@ -94,7 +96,7 @@ export function ProjectsBrowser({ types, items }: ProjectsBrowserProps) {
         ))}
       </div>
       {visibleItems.length === 0 ? (
-        <p role="status" className="text-16 text-muted">
+        <p role="status" className="text-16 text-muted-on-surface">
           {EMPTY_MESSAGE}
         </p>
       ) : (
@@ -121,12 +123,12 @@ export function ProjectsBrowser({ types, items }: ProjectsBrowserProps) {
                 className={
                   index === activeSlide
                     ? "h-2 w-5 rounded-pill bg-ink"
-                    : "size-2 rounded-full bg-border"
+                    : "size-2 rounded-full bg-input-border"
                 }
               />
             ))}
           </div>
-          <p className="text-13 font-medium text-muted">{SWIPE_HINT}</p>
+          <p className="text-13 font-medium text-muted-on-surface">{SWIPE_HINT}</p>
         </div>
       )}
     </>

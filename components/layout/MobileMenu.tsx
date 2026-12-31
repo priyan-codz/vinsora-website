@@ -16,6 +16,7 @@ type MobileMenuProps = {
   contactHref: string;
   phoneDisplay: string;
   phoneHref: string;
+  whatsAppHref: string | null;
   locationLabel: string;
 };
 
@@ -24,6 +25,7 @@ export function MobileMenu({
   contactHref,
   phoneDisplay,
   phoneHref,
+  whatsAppHref,
   locationLabel,
 }: MobileMenuProps) {
   const [isOpen, setIsOpen] = useState(false);
@@ -107,6 +109,18 @@ export function MobileMenu({
         <Button href={phoneHref} variant="onDark" width="full" onClick={handleClose}>
           {`Call ${phoneDisplay}`}
         </Button>
+        {whatsAppHref && (
+          <Button
+            href={whatsAppHref}
+            isExternal
+            variant="onDark"
+            width="full"
+            onClick={handleClose}
+          >
+            WhatsApp us
+            <span className="sr-only"> (opens in a new tab)</span>
+          </Button>
+        )}
         <p className="text-15 font-medium text-muted-dark">{locationLabel}</p>
       </div>
     </div>

@@ -12,9 +12,9 @@ type DetailHeroProps = {
 
 export function DetailHero({ project }: DetailHeroProps) {
   const tags = [
-    { label: getProjectTypeLabel(project.type), variant: "accent" as const },
+    { label: getProjectTypeLabel(project.type), variant: "onDark" as const },
     { label: project.detail.platform, variant: "onDark" as const },
-    { label: project.year, variant: "onDark" as const },
+    { label: project.status ?? project.year, variant: "onDark" as const },
   ];
 
   return (
@@ -41,8 +41,18 @@ export function DetailHero({ project }: DetailHeroProps) {
           {project.detail.summary}
         </p>
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
+          {project.storeUrl && (
+            <Button href={project.storeUrl} isExternal width="fullOnMobile">
+              Get it on Google Play
+            </Button>
+          )}
           {project.liveUrl && (
-            <Button href={project.liveUrl} isExternal width="fullOnMobile">
+            <Button
+              href={project.liveUrl}
+              isExternal
+              variant={project.storeUrl ? "onDark" : "primary"}
+              width="fullOnMobile"
+            >
               Visit Live Project
             </Button>
           )}

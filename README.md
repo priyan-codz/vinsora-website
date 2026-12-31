@@ -40,6 +40,7 @@ The form posts JSON (name, email, phone, service, message, `_subject` "New reque
 |---|---|
 | Company name, tagline, SEO, phone, address, map, LinkedIn, About, Vision, Mission, Values, Services, location | `config/company.json` |
 | Projects, filter types and detail page content | `config/projects.json` |
+| Privacy policy text | `config/privacy.json` |
 | Design tokens (colours, type, radius, shadows) | the `@theme` block in `app/globals.css` |
 | Design reference | `design-spec.md` and the screenshots in `design/` |
 
@@ -55,6 +56,8 @@ The phone is still a placeholder (`"<ADD NUMBER>"`). Until it's set, the site sh
 3. Optional portrait version for phones: `full-mobile.mp4` (9:16). It is used only in the full-screen modal below 1024px.
 4. In `config/projects.json`, set `"videoReady": true` for that project, and `"hasMobileVersions": true` if you added `full-mobile.mp4`. Update `detail.duration` to the real length of `full.mp4`.
 5. Screenshots for the detail page: add `screenshot-1.jpg` etc. to the same folder and list the file names in `detail.screenshots`.
+
+For a project that isn't finished, set `"status": "In progress"` and `"videoReady": false`: the card shows its name instead of a video.
 
 To add a new project, add an entry to `projects` in `config/projects.json` (copy an existing one) and create its video folder. Its detail page is generated automatically.
 

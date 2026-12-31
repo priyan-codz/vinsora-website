@@ -94,7 +94,7 @@ function build(variant) {
       const a = r(Math.max(c.S + 0.35, i === 0 ? introDur + 0.3 : 0));
       const b = r(c.E - 0.12);
       if (b - a < 1.2) return;
-      html.push(`<div id="cap-${c.name}" class="clip cap" data-start="${a}" data-duration="${r(b - a)}" data-track-index="1"><div class="capbox" id="capb-${c.name}">${words(text, `cw cw-${c.name}`, true)}</div></div>`);
+      html.push(`<div id="cap-${c.name}" class="clip cap${!mobile && copy.captionRight?.includes(c.name) ? ' cap-right' : ''}" data-start="${a}" data-duration="${r(b - a)}" data-track-index="1"><div class="capbox" id="capb-${c.name}">${words(text, `cw cw-${c.name}`, true)}</div></div>`);
       js.push(`tl.fromTo(".cw-${c.name}", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067, ease: "power4.out" }, ${a});`);
       js.push(`tl.fromTo("#capb-${c.name}", { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(6px)", duration: 0.18, ease: "power3.in", immediateRender: false }, ${r(b - 0.2)});`);
     });
@@ -276,6 +276,7 @@ function build(variant) {
       #t-kind-text { position: relative; }
       #t-line { margin-top: ${mobile ? 18 : 22}px; font-size: ${D.line}px; font-weight: 500; line-height: 1.3; color: #3a3a3a; }
       .cap { position: absolute; left: ${D.capL}px; bottom: ${D.capB}px; z-index: 3; }
+      .cap-right { left: auto; right: ${D.capL}px; }
       .capbox { background: #F2F2F0; color: var(--ink); font-size: ${D.cap}px; font-weight: 800; letter-spacing: -0.01em; padding: ${mobile ? '22px 32px' : '18px 30px'}; border-radius: 14px; white-space: nowrap; box-shadow: 0 12px 30px rgba(0,0,0,0.25); }
       .acc { background: var(--accent); padding: 0 10px; border-radius: 8px; }
       #cursor { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; z-index: 6; pointer-events: none; }
