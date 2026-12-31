@@ -62,7 +62,7 @@ export function DetailResults({ project }: DetailResultsProps) {
             <ul className="flex flex-wrap gap-2">
               {stack.map((item) => (
                 <li key={item}>
-                  <Tag variant="light">{item}</Tag>
+                  <Tag>{item}</Tag>
                 </li>
               ))}
             </ul>

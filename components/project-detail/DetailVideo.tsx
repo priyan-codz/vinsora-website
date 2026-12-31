@@ -17,7 +17,7 @@ export function DetailVideo({ project }: DetailVideoProps) {
   }
 
   return (
-    <section data-theme="dark" className="bg-ink">
+    <section data-theme="light" className="bg-white">
       <Container className="pb-10 lg:pb-24">
         <VideoModal
           label={`Play ${project.title} walkthrough`}

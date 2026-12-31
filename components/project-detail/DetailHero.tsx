@@ -12,17 +12,17 @@ type DetailHeroProps = {
 
 export function DetailHero({ project }: DetailHeroProps) {
   const tags = [
-    { label: getProjectTypeLabel(project.type), variant: "onDark" as const },
-    { label: project.detail.platform, variant: "onDark" as const },
-    { label: project.status ?? project.year, variant: "onDark" as const },
+    { label: getProjectTypeLabel(project.type) },
+    { label: project.detail.platform },
+    { label: project.status ?? project.year },
   ];
 
   return (
-    <section data-theme="dark" className="bg-ink">
+    <section data-theme="light" className="bg-white">
       <Container className="flex flex-col gap-5 pt-8 pb-10 lg:gap-7 lg:pt-14 lg:pb-20">
         <Link
           href={getSectionHref("projects", "/")}
-          className="inline-flex items-center gap-2 self-start text-15 font-semibold text-muted-dark"
+          className="inline-flex items-center gap-2 self-start text-15 font-semibold text-muted"
         >
           <Icon name="arrow-left" />
           All projects
@@ -30,14 +30,14 @@ export function DetailHero({ project }: DetailHeroProps) {
         <ul className="flex flex-wrap gap-2">
           {tags.map((tag) => (
             <li key={tag.label}>
-              <Tag variant={tag.variant}>{tag.label}</Tag>
+              <Tag>{tag.label}</Tag>
             </li>
           ))}
         </ul>
-        <h1 className="text-44 leading-100 font-extrabold text-white lg:text-80 lg:leading-100">
+        <h1 className="text-44 leading-100 font-heading text-ink lg:text-72 lg:leading-100">
           {project.title}
         </h1>
-        <p className="max-w-detail-summary text-17 leading-150 text-muted-dark lg:text-22 lg:leading-150 lg:tracking-normal">
+        <p className="max-w-detail-summary text-17 leading-150 text-muted lg:text-22 lg:leading-150 lg:tracking-normal">
           {project.detail.summary}
         </p>
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
@@ -50,13 +50,13 @@ export function DetailHero({ project }: DetailHeroProps) {
             <Button
               href={project.liveUrl}
               isExternal
-              variant={project.storeUrl ? "onDark" : "primary"}
+              variant={project.storeUrl ? "secondary" : "primary"}
               width="fullOnMobile"
             >
               Visit Live Project
             </Button>
           )}
-          <Button href={getSectionHref("contact", "/")} variant="onDark" width="fullOnMobile">
+          <Button href={getSectionHref("contact", "/")} variant="secondary" width="fullOnMobile">
             Start a Similar Project
           </Button>
         </div>

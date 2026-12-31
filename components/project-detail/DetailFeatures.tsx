@@ -28,11 +28,11 @@ export function DetailFeatures({ features, isInProgress }: DetailFeaturesProps) 
             >
               <span
                 aria-hidden="true"
-                className="grid size-8 place-items-center rounded-badge bg-surface text-13 font-extrabold text-ink"
+                className="grid size-8 place-items-center rounded-badge bg-surface text-13 font-semibold text-ink"
               >
                 {formatFeatureNumber(index)}
               </span>
-              <h3 className="text-20 font-extrabold text-ink">{feature.title}</h3>
+              <h3 className="text-20 font-heading text-ink">{feature.title}</h3>
               <p className="text-15 leading-150 text-muted">{feature.text}</p>
             </li>
           ))}

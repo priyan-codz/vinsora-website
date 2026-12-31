@@ -10,25 +10,20 @@ export function ServiceCtaTile() {
 
   return (
     <div
-      data-theme="dark"
-      className="flex h-full flex-col gap-3 rounded-card bg-ink p-6 lg:gap-3.5 lg:p-7"
+      data-theme="light"
+      className="flex h-full flex-col gap-4 rounded-card border border-accent bg-accent p-6"
     >
-      <span
-        aria-hidden="true"
-        className="hidden size-12 place-items-center rounded-full bg-dark-3 text-white lg:grid"
-      >
-        <Icon name="phone" />
-      </span>
-      <h3 className="text-20 font-extrabold text-white">{CTA_TITLE}</h3>
-      <p className="text-15 leading-150 text-muted-dark">{CTA_TEXT}</p>
+      <Icon name="phone" size={28} className="hidden shrink-0 text-ink lg:block" />
+      <h3 className="text-20 font-heading text-ink">{CTA_TITLE}</h3>
+      <p className="text-15 leading-150 text-ink">{CTA_TEXT}</p>
       <a
         href={contactHref}
-        className="hidden items-center gap-2 self-start text-15 leading-120 font-semibold text-accent lg:inline-flex"
+        className="hidden items-center gap-2 self-start text-15 leading-120 font-semibold text-ink lg:inline-flex"
       >
         Talk to us
         <Icon name="arrow-right" />
       </a>
-      <Button href={contactHref} width="full" className="lg:hidden">
+      <Button href={contactHref} variant="solid" width="full" className="lg:hidden">
         Talk to Us
       </Button>
     </div>

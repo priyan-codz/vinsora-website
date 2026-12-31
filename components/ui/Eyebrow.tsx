@@ -15,11 +15,5 @@ type EyebrowProps = {
 };
 
 export function Eyebrow({ children, tone = "muted" }: EyebrowProps) {
-  return (
-    <p
-      className={`text-12 leading-120 font-semibold tracking-eyebrow uppercase lg:text-13 ${TONE_CLASSES[tone]}`}
-    >
-      {children}
-    </p>
-  );
+  return <p className={`text-14 leading-120 font-semibold ${TONE_CLASSES[tone]}`}>{children}</p>;
 }

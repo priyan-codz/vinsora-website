@@ -78,7 +78,7 @@ export function VideoModal({ children, label, tint, src, mobileSrc }: VideoModal
           className="grid aspect-video w-full max-w-content place-items-center rounded-video"
           style={{ backgroundImage: getVideoBackground(tint) }}
         >
-          <p className="text-20 font-extrabold text-white">{COMING_SOON}</p>
+          <p className="text-20 font-heading text-white">{COMING_SOON}</p>
         </div>
       )}
     </div>

@@ -21,7 +21,7 @@ export function Projects() {
       <Container className="flex flex-col gap-6 lg:gap-10">
         <SectionHeading title={SECTION_TITLE} />
         <ProjectsBrowser types={getUsedProjectTypes(PROJECT_TYPES, PROJECTS)} items={items} />
-        <div className="-mt-3 flex flex-col items-center gap-6 lg:mt-0 lg:flex-row lg:justify-center lg:pt-4">
+        <div className="-mt-3 flex flex-col items-center gap-6 lg:mt-0 lg:flex-row">
           <p className="hidden text-18 font-medium text-ink lg:block">{CTA_PROMPT}</p>
           <Button href={getSectionHref("contact")} variant="secondary" width="fullOnMobile">
             Discuss Your Project

@@ -23,7 +23,7 @@ export function Stat({ value, label, theme = "dark", size = "default" }: StatPro
 
   return (
     <div className="flex flex-col gap-1">
-      <span className={`font-extrabold whitespace-nowrap ${SIZE_CLASSES[size]} ${colors.value}`}>
+      <span className={`font-heading whitespace-nowrap ${SIZE_CLASSES[size]} ${colors.value}`}>
         {value}
       </span>
       <span className={`text-14 ${colors.label}`}>{label}</span>

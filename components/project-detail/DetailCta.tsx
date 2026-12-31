@@ -10,20 +10,22 @@ export function DetailCta() {
   const contactHref = getSectionHref("contact", "/");
 
   return (
-    <section data-theme="dark" className="bg-ink py-16 lg:py-28">
-      <Container className="flex flex-col items-start gap-6 lg:items-center lg:text-center">
-        <h2 className="text-32 font-extrabold text-white lg:text-56">{CTA_TITLE}</h2>
-        <p className="text-16 leading-150 text-muted-dark lg:text-20 lg:leading-150 lg:tracking-normal">
-          {CTA_TEXT}
-        </p>
-        <div className="flex w-full flex-col gap-3 lg:w-auto lg:flex-row lg:items-center">
-          <Button href={contactHref} width="fullOnMobile">
-            Start a Project
-          </Button>
-          <Button href={getPhoneHref(contactHref)} variant="onDark" width="fullOnMobile">
-            <span className="lg:hidden">Call Now</span>
-            <span className="hidden lg:inline">{`Call ${getPhoneDisplay()}`}</span>
-          </Button>
+    <section data-theme="light" className="bg-accent py-16 lg:py-28">
+      <Container className="flex flex-col items-start gap-6 lg:grid lg:grid-cols-2">
+        <h2 className="text-32 font-heading text-ink lg:text-56">{CTA_TITLE}</h2>
+        <div className="flex w-full flex-col gap-6 lg:gap-8">
+          <p className="text-16 leading-150 text-ink lg:text-20 lg:leading-150 lg:tracking-normal">
+            {CTA_TEXT}
+          </p>
+          <div className="flex w-full flex-col gap-3 lg:w-auto lg:flex-row lg:items-center">
+            <Button href={contactHref} variant="solid" width="fullOnMobile">
+              Start a Project
+            </Button>
+            <Button href={getPhoneHref(contactHref)} variant="secondary" width="fullOnMobile">
+              <span className="lg:hidden">Call Now</span>
+              <span className="hidden lg:inline">{`Call ${getPhoneDisplay()}`}</span>
+            </Button>
+          </div>
         </div>
       </Container>
     </section>

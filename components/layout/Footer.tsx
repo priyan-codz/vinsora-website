@@ -9,7 +9,7 @@ import { getPhoneDisplay, getPhoneHref } from "@/lib/phone";
 import { PROJECT_TYPES } from "@/lib/projects";
 
 const COPYRIGHT_YEAR = new Date().getFullYear();
-const LINK_CLASSES = "text-14 leading-135 text-muted-dark lg:text-15 lg:leading-130";
+const LINK_CLASSES = "text-14 leading-135 text-muted-on-surface lg:leading-130";
 
 type FooterProps = {
   anchorBase?: string;
@@ -26,7 +26,7 @@ function FooterColumn({
 }) {
   return (
     <div className={`flex flex-col gap-2.5 lg:gap-3 ${className}`}>
-      <h2 className="text-14 leading-120 font-semibold text-white">{title}</h2>
+      <h2 className="text-14 leading-120 font-semibold text-ink">{title}</h2>
       <ul className={`flex flex-col gap-2.5 lg:gap-3 ${LINK_CLASSES}`}>{children}</ul>
     </div>
   );
@@ -37,12 +37,14 @@ export function Footer({ anchorBase = "" }: FooterProps) {
   const phoneHref = getPhoneHref(getSectionHref("contact", anchorBase));
 
   return (
-    <footer data-theme="dark" className="border-t border-dark-3 bg-ink">
+    <footer data-theme="light" className="border-t border-border bg-surface">
       <Container className="flex flex-col gap-7 pt-12 pb-8 lg:gap-12 lg:pt-16 lg:pb-10">
-        <div className="flex flex-col gap-7 lg:flex-row lg:justify-between">
+        <div className="flex flex-col gap-7 lg:grid lg:grid-cols-4 lg:gap-6">
           <div className="flex flex-col items-start gap-3 lg:gap-4">
             <Logo />
-            <p className="text-15 text-muted-dark lg:max-w-footer-tagline">{company.tagline}</p>
+            <p className="text-15 text-muted-on-surface lg:max-w-footer-tagline">
+              {company.tagline}
+            </p>
             <a
               href={company.contact.socials.linkedin}
               target="_blank"
@@ -53,7 +55,7 @@ export function Footer({ anchorBase = "" }: FooterProps) {
               <LinkedInBadge variant="dark" />
             </a>
           </div>
-          <div className="flex flex-wrap gap-x-6 gap-y-7 lg:flex-nowrap lg:gap-16">
+          <div className="flex flex-wrap gap-x-6 gap-y-7 lg:contents">
             <FooterColumn title="Company" className="w-40.75 lg:w-auto">
               {getNavLinks(anchorBase).map((link) => (
                 <li key={link.href}>
@@ -78,21 +80,21 @@ export function Footer({ anchorBase = "" }: FooterProps) {
             </FooterColumn>
           </div>
         </div>
-        <div className="flex flex-col gap-2 border-t border-dark-3 pt-5 text-13 text-muted-dark lg:flex-row lg:justify-between lg:pt-6 lg:text-14">
-          <p>
+        <div className="flex flex-col gap-2 border-t border-border pt-5 text-13 text-muted-on-surface lg:grid lg:grid-cols-4 lg:gap-6 lg:pt-6 lg:text-14">
+          <p className="lg:col-span-3">
             {`© ${COPYRIGHT_YEAR} ${company.name}. All rights reserved. Part of `}
             <a
               href={company.parent.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="underline underline-offset-2 hover:text-white"
+              className="underline underline-offset-2 hover:text-ink"
             >
               {company.parent.name}
               <span className="sr-only"> (opens in a new tab)</span>
             </a>
             .
           </p>
-          <Link href="/privacy" className="self-start py-1 hover:text-white">
+          <Link href="/privacy" className="self-start py-1 hover:text-ink">
             Privacy Policy
           </Link>
         </div>

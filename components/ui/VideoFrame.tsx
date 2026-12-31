@@ -56,7 +56,7 @@ export function VideoFrame({
 
   return (
     <span
-      className={`relative block w-full overflow-hidden rounded-video ${SIZE_CLASSES[size]}`}
+      className={`relative block w-full overflow-hidden rounded-video border border-border ${SIZE_CLASSES[size]}`}
       style={{ backgroundImage: getVideoBackground(tint) }}
     >
       {poster && <PosterLayer src={poster} />}

@@ -6,9 +6,9 @@ export function VisionMission() {
 
   return (
     <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">
-      <div className="flex flex-col gap-3.5 rounded-card bg-ink p-6 lg:gap-5 lg:rounded-card-lg lg:p-12">
-        <Eyebrow tone="accent">Our vision</Eyebrow>
-        <p className="text-18 leading-145 font-semibold tracking-heading text-white lg:text-24 lg:leading-140">
+      <div className="flex flex-col gap-3.5 rounded-card bg-surface p-6 lg:gap-5 lg:rounded-card-lg lg:p-12">
+        <Eyebrow tone="mutedOnSurface">Our vision</Eyebrow>
+        <p className="text-18 leading-145 font-semibold tracking-heading text-ink lg:text-24 lg:leading-140">
           {company.vision}
         </p>
       </div>

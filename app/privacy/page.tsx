@@ -19,13 +19,13 @@ export default function PrivacyPage() {
       <main data-theme="light" className="bg-white py-16 lg:py-28">
         <Container className="flex flex-col gap-10 lg:gap-14">
           <div className="flex max-w-detail-summary flex-col gap-4">
-            <h1 className="text-44 font-extrabold text-ink lg:text-56">{privacy.title}</h1>
+            <h1 className="text-44 font-heading text-ink lg:text-56">{privacy.title}</h1>
             <p className="text-17 text-muted lg:text-20 lg:leading-150">{privacy.intro}</p>
             <p className="text-14 text-muted">{`Last updated ${privacy.updated}`}</p>
           </div>
           {privacy.sections.map((section) => (
             <section key={section.title} className="flex max-w-detail-summary flex-col gap-3">
-              <h2 className="text-24 font-extrabold text-ink">{section.title}</h2>
+              <h2 className="text-24 font-heading text-ink">{section.title}</h2>
               <p className="text-16 leading-155 text-muted lg:text-18">{section.text}</p>
             </section>
           ))}

@@ -6,7 +6,7 @@ const NEW_TAB_NOTE = "(opens in a new tab)";
 
 export function MapCard() {
   return (
-    <div className="relative h-50 w-full overflow-hidden rounded-card bg-map lg:h-55">
+    <div className="relative h-50 w-full overflow-hidden rounded-card bg-map lg:h-auto lg:min-h-50 lg:flex-1">
       <iframe
         src={company.contact.mapEmbedUrl}
         title={`${company.name} location map`}
@@ -15,7 +15,7 @@ export function MapCard() {
         className="absolute inset-0 size-full border-0"
       />
       <div className="absolute top-3 left-3 flex flex-col gap-0.5 rounded-input bg-white px-3.5 py-2.5 lg:top-4 lg:left-4">
-        <p className="text-13 leading-120 font-extrabold text-ink lg:text-14">{company.name}</p>
+        <p className="text-13 leading-120 font-semibold text-ink lg:text-14">{company.name}</p>
         <p className="text-12 leading-120 text-muted lg:text-13">{getMapAreaLabel()}</p>
       </div>
       <a

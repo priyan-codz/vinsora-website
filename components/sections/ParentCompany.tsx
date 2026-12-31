@@ -33,29 +33,25 @@ export function ParentCompany() {
   const storeUrl = getProjectBySlug(parent.product.slug)?.storeUrl;
 
   return (
-    <section id="parent-company" data-theme="dark" className="overflow-hidden bg-ink">
-      <Container className="flex flex-col gap-12 pt-18 lg:flex-row lg:items-center lg:gap-20 lg:pt-0">
-        <div className="flex flex-col gap-8 lg:w-1/2 lg:py-30">
+    <section id="parent-company" data-theme="light" className="overflow-hidden bg-accent">
+      <Container className="flex flex-col gap-12 pt-18 lg:grid lg:grid-cols-2 lg:items-center lg:gap-6 lg:pt-0">
+        <div className="flex flex-col gap-8 lg:py-30 lg:pr-12">
           <div className="flex flex-col gap-4 lg:gap-5">
-            <h2 className="text-32 font-extrabold text-white lg:text-48">{parent.title}</h2>
-            <p className="text-16 leading-155 text-muted-dark lg:text-18">{parent.text}</p>
-          </div>
-          <div className="flex flex-col gap-3 border-t border-line-dark pt-8">
-            <h3 className="text-22 font-extrabold text-white lg:text-26">{parent.product.title}</h3>
-            <p className="text-16 leading-155 text-muted-dark lg:text-18">{parent.product.text}</p>
+            <h2 className="text-32 font-heading text-ink lg:text-48">{parent.product.title}</h2>
+            <p className="text-16 leading-155 text-ink lg:text-18">{parent.product.text}</p>
           </div>
           <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:gap-4">
             {storeUrl && (
-              <Button href={storeUrl} isExternal width="fullOnMobile">
+              <Button href={storeUrl} isExternal variant="solid" width="fullOnMobile">
                 Get it on Google Play
               </Button>
             )}
-            <Button href={parent.url} isExternal variant="onDark" width="fullOnMobile">
+            <Button href={parent.url} isExternal variant="secondary" width="fullOnMobile">
               Visit Website
             </Button>
           </div>
         </div>
-        <ul className="grid h-80 grid-cols-3 gap-3 lg:h-160 lg:flex-1 lg:gap-5 lg:pt-20">
+        <ul className="grid h-80 grid-cols-3 gap-3 lg:h-160 lg:gap-6 lg:pt-20">
           {SCREENS.map((screen) => (
             <li key={screen.src} className={screen.className}>
               <Image
@@ -64,7 +60,7 @@ export function ParentCompany() {
                 width={screen.width}
                 height={screen.height}
                 sizes="(min-width: 1024px) 190px, 30vw"
-                className="w-full rounded-card border border-line-dark"
+                className="w-full rounded-card border-4 border-ink"
               />
             </li>
           ))}

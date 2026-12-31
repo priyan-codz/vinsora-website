@@ -25,9 +25,7 @@ export function SectionHeading({
   return (
     <div className={`flex flex-col ${styles.root}`}>
       {eyebrow ? <Eyebrow tone={eyebrowTone}>{eyebrow}</Eyebrow> : null}
-      <h2 className={`text-32 font-extrabold text-ink lg:text-48 ${styles.title}`.trim()}>
-        {title}
-      </h2>
+      <h2 className={`text-32 font-heading text-ink lg:text-48 ${styles.title}`.trim()}>{title}</h2>
     </div>
   );
 }

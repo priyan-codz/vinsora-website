@@ -34,9 +34,9 @@ function StoryBlock({
   text: string;
 }) {
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 lg:pr-12">
       <Eyebrow tone={tone}>{eyebrow}</Eyebrow>
-      <h2 className="text-26 leading-115 font-extrabold tracking-display text-ink lg:text-32 lg:leading-115">
+      <h2 className="text-26 leading-115 font-heading tracking-display text-ink lg:text-32 lg:leading-115">
         {title}
       </h2>
       <p className="text-16 leading-155 text-muted lg:text-18">{text}</p>
@@ -68,7 +68,7 @@ export function DetailOverview({ project }: DetailOverviewProps) {
             </div>
           ))}
         </dl>
-        <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
+        <div className="grid gap-10 lg:grid-cols-2 lg:gap-6">
           <StoryBlock
             eyebrow="The problem"
             tone="muted"

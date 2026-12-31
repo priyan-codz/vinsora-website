@@ -10,18 +10,18 @@ export function CallCard() {
   const whatsAppHref = getWhatsAppHref();
 
   return (
-    <div className="flex flex-col gap-4 rounded-card border border-dark-3 bg-dark-2 p-5 lg:flex-row lg:items-center lg:p-6">
+    <div className="flex flex-col gap-4 rounded-card bg-surface p-6 lg:flex-row lg:items-center">
       <span
         aria-hidden="true"
-        className="hidden size-12 shrink-0 place-items-center rounded-full bg-dark-3 text-white lg:grid"
+        className="hidden size-12 shrink-0 place-items-center rounded-full bg-accent text-ink xl:grid"
       >
         <Icon name="phone" />
       </span>
       <div className="flex flex-col gap-1">
-        <p className="text-14 leading-120 font-medium text-muted-dark">{CALL_LABEL}</p>
+        <p className="text-14 leading-120 font-medium text-muted-on-surface">{CALL_LABEL}</p>
         <a
           href={phoneHref}
-          className="self-start text-26 leading-120 font-extrabold text-accent lg:text-28 lg:leading-120"
+          className="self-start text-26 leading-120 font-heading whitespace-nowrap text-ink lg:text-22 lg:leading-120 xl:text-24 xl:leading-120"
         >
           {phoneDisplay}
         </a>
@@ -33,7 +33,7 @@ export function CallCard() {
         <Button
           href={whatsAppHref}
           isExternal
-          variant="onDark"
+          variant="secondary"
           width="fullOnMobile"
           className="lg:ml-auto"
         >

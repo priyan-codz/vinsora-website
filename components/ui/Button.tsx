@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { MouseEventHandler, ReactNode } from "react";
 import { Icon } from "@/components/ui/Icon";
 
-export type ButtonVariant = "primary" | "secondary" | "onDark";
+export type ButtonVariant = "primary" | "secondary" | "solid";
 export type ButtonWidth = "auto" | "full" | "fullOnMobile";
 
 const BASE_CLASSES =
@@ -21,10 +21,10 @@ const VARIANT_CLASSES: Record<ButtonVariant, { root: string; hover: string; badg
     hover: "",
     badge: "bg-ink text-white",
   },
-  onDark: {
-    root: "my-[1.5px] text-white ring-[1.5px] ring-white",
-    hover: "",
-    badge: "bg-white text-ink",
+  solid: {
+    root: "bg-ink text-white",
+    hover: "hover:bg-dark-3",
+    badge: "bg-accent text-ink",
   },
 };
 
@@ -83,7 +83,7 @@ function ButtonContent({
 export function Button(props: ButtonProps) {
   const { children, variant = "primary", width = "auto", className = "" } = props;
   const styles = VARIANT_CLASSES[variant];
-  const widthClasses = (variant === "primary" ? WIDTH_CLASSES : OUTLINED_WIDTH_CLASSES)[width];
+  const widthClasses = (variant === "secondary" ? OUTLINED_WIDTH_CLASSES : WIDTH_CLASSES)[width];
   const isPending = props.href === undefined && props.isPending === true;
   const stateClasses = isPending ? PENDING_CLASSES : styles.hover;
   const classes =

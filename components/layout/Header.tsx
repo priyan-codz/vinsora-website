@@ -19,16 +19,16 @@ export function Header({ anchorBase = "" }: HeaderProps) {
   const whatsAppHref = getWhatsAppHref();
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/8 bg-ink">
-      <Container className="flex items-center justify-between py-3 lg:py-4.5">
-        <div className="flex flex-col gap-2">
+    <header className="sticky top-0 z-40 border-b border-border bg-white">
+      <Container className="flex items-center justify-between py-3 lg:py-4.5 xl:grid xl:grid-cols-[1fr_auto_1fr]">
+        <div className="flex flex-col items-start gap-2">
           <Logo />
           <a
             href={company.parent.url}
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`${company.parent.endorsement} (opens in a new tab)`}
-            className="hidden text-12 leading-120 font-medium text-muted-dark transition-colors hover:text-white lg:block"
+            className="hidden text-12 leading-120 font-medium text-muted transition-colors hover:text-ink lg:block"
           >
             {company.parent.endorsement}
           </a>
@@ -39,7 +39,7 @@ export function Header({ anchorBase = "" }: HeaderProps) {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="text-16 font-medium text-nav transition-colors hover:text-white"
+                  className="text-16 font-medium text-ink transition-colors hover:text-solution"
                 >
                   {link.label}
                 </a>
@@ -47,8 +47,8 @@ export function Header({ anchorBase = "" }: HeaderProps) {
             ))}
           </ul>
         </nav>
-        <div className="hidden items-center gap-6 lg:flex">
-          <a href={phoneHref} className="text-16 font-semibold text-white">
+        <div className="hidden items-center justify-end gap-6 lg:flex">
+          <a href={phoneHref} className="text-16 font-semibold text-ink">
             {phoneDisplay}
           </a>
           <Button href={contactHref}>Start a Project</Button>
@@ -60,7 +60,7 @@ export function Header({ anchorBase = "" }: HeaderProps) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp us (opens in a new tab)"
-              className="grid size-11 place-items-center rounded-full border border-line-dark text-white max-[359px]:hidden"
+              className="grid size-11 place-items-center rounded-full border border-border text-ink max-[359px]:hidden"
             >
               <Icon name="whatsapp" size={20} />
             </a>

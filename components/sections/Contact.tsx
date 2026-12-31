@@ -13,10 +13,10 @@ export function Contact() {
   const serviceTitles = company.services.map((service) => service.title);
 
   return (
-    <section id="contact" data-theme="dark" className="bg-ink py-18 lg:py-30">
-      <Container className="flex flex-col gap-6 lg:flex-row lg:items-start lg:gap-16">
-        <div className="flex flex-col gap-6 lg:w-125 lg:shrink-0 lg:gap-7">
-          <h2 className="text-32 font-extrabold text-white lg:text-48">{SECTION_TITLE}</h2>
+    <section id="contact" data-theme="light" className="bg-white py-18 lg:py-30">
+      <Container className="flex flex-col gap-6 lg:grid lg:grid-cols-2">
+        <div className="flex min-w-0 flex-col gap-6">
+          <h2 className="text-32 font-heading text-ink lg:mb-4 lg:text-48">{SECTION_TITLE}</h2>
           <CallCard />
           <AddressRow />
           <LinkedInRow />

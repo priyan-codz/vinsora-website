@@ -24,7 +24,7 @@
   --color-error: #d93636;
   --color-error-bg: #fdecec;
   --color-error-text: #a32020;
-  --color-solution: #5c8a00;
+  --color-solution: #527c00;
   --color-linkedin: #0a66c2;
   --color-map: #e7eae3;
   --color-shot-from: #e9e9e6;
@@ -34,9 +34,9 @@
   --color-video-end: #141414;
 
   --text-*: initial;
-  --text-80: 80px;
-  --text-80--line-height: 1.08;
-  --text-80--letter-spacing: -0.02em;
+  --text-72: 72px;
+  --text-72--line-height: 1.08;
+  --text-72--letter-spacing: -0.03em;
   --text-56: 56px;
   --text-56--line-height: 1.08;
   --text-56--letter-spacing: -0.02em;
@@ -113,7 +113,6 @@
   --tracking-heading: -0.01em;
   --tracking-normal: 0;
   --tracking-logo: 0.06em;
-  --tracking-eyebrow: 0.1em;
 
   --radius-*: initial;
   --radius-pill: 999px;
@@ -143,6 +142,12 @@
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
+@utility font-heading {
+  font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  font-stretch: 112%;
+  font-weight: 600;
+}
+
 @layer base {
   html {
     scroll-padding-top: 69px;
@@ -150,7 +155,7 @@
 
   @media (min-width: 1024px) {
     html {
-      scroll-padding-top: 81px;
+      scroll-padding-top: 83px;
     }
   }
 

@@ -72,16 +72,16 @@ export function MobileMenu({
       role="dialog"
       aria-modal="true"
       aria-label="Menu"
-      className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-ink lg:hidden"
+      className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-white lg:hidden"
     >
-      <div className="flex items-center justify-between border-b border-dark-3 px-5 py-3">
+      <div className="flex items-center justify-between border-b border-border px-5 py-3">
         <Logo />
         <button
           ref={closeButtonRef}
           type="button"
           aria-label="Close menu"
           onClick={handleClose}
-          className="grid size-11 place-items-center rounded-full border border-line-dark text-white"
+          className="grid size-11 place-items-center rounded-full border border-border text-ink"
         >
           <Icon name="close" />
         </button>
@@ -93,10 +93,10 @@ export function MobileMenu({
               <a
                 href={link.href}
                 onClick={handleClose}
-                className="flex items-center justify-between border-b border-dark-3 py-5 text-28 font-extrabold text-white"
+                className="flex items-center justify-between border-b border-border py-5 text-28 font-heading text-ink"
               >
                 {link.label}
-                <Icon name="arrow-right" className="text-accent" />
+                <Icon name="arrow-right" className="text-ink" />
               </a>
             </li>
           ))}
@@ -106,14 +106,14 @@ export function MobileMenu({
         <Button href={contactHref} width="full" onClick={handleClose}>
           Start a Project
         </Button>
-        <Button href={phoneHref} variant="onDark" width="full" onClick={handleClose}>
+        <Button href={phoneHref} variant="secondary" width="full" onClick={handleClose}>
           {`Call ${phoneDisplay}`}
         </Button>
         {whatsAppHref && (
           <Button
             href={whatsAppHref}
             isExternal
-            variant="onDark"
+            variant="secondary"
             width="full"
             onClick={handleClose}
           >
@@ -121,7 +121,7 @@ export function MobileMenu({
             <span className="sr-only"> (opens in a new tab)</span>
           </Button>
         )}
-        <p className="text-15 font-medium text-muted-dark">{locationLabel}</p>
+        <p className="text-15 font-medium text-muted">{locationLabel}</p>
       </div>
     </div>
   );
@@ -135,7 +135,7 @@ export function MobileMenu({
         aria-expanded={isOpen}
         aria-controls={MENU_ID}
         onClick={handleOpenClick}
-        className="grid size-11 place-items-center rounded-full border border-line-dark text-white"
+        className="grid size-11 place-items-center rounded-full border border-border text-ink"
       >
         <Icon name="menu" />
       </button>

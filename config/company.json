@@ -12,7 +12,7 @@
     "url": "https://kollywoodgames.com/",
     "endorsement": "A Bilet Kollywood Games company",
     "title": "Part of Bilet Kollywood Games.",
-    "text": "VINSORA is the technology services company of Bilet Kollywood Games Private Limited, the Coimbatore startup behind the Kollywood Games app.",
+    "text": "VINSORA is the technology services company of Bilet Kollywood Games Private Limited, a startup based in Coimbatore. Our own team built its Kollywood Games app, a free Tamil cinema quiz that is live on Google Play.",
     "product": {
       "slug": "kollywood-games",
       "title": "Play Kollywood Games",
@@ -53,19 +53,74 @@
     "We aim to understand real-world challenges, build meaningful solutions, and create long-term relationships with our clients."
   ],
   "values": [
-    { "title": "Innovation", "text": "Continuously exploring better ways to solve problems.", "icon": "lightbulb" },
-    { "title": "Integrity", "text": "Building trust through transparency and responsibility.", "icon": "shield-check" },
-    { "title": "Quality", "text": "Delivering reliable and user-friendly solutions.", "icon": "badge-check" },
-    { "title": "Collaboration", "text": "Growing together with our clients and team.", "icon": "users" },
-    { "title": "Continuous Learning", "text": "Adapting to emerging technologies.", "icon": "graduation-cap" }
+    {
+      "title": "Innovation",
+      "text": "Continuously exploring better ways to solve problems.",
+      "icon": "lightbulb"
+    },
+    {
+      "title": "Integrity",
+      "text": "Building trust through transparency and responsibility.",
+      "icon": "shield-check"
+    },
+    {
+      "title": "Quality",
+      "text": "Delivering reliable and user-friendly solutions.",
+      "icon": "badge-check"
+    },
+    {
+      "title": "Collaboration",
+      "text": "Growing together with our clients and team.",
+      "icon": "users"
+    },
+    {
+      "title": "Continuous Learning",
+      "text": "Adapting to emerging technologies.",
+      "icon": "graduation-cap"
+    }
   ],
   "services": [
-    { "slug": "websites", "title": "Website Design & Development", "description": "Fast, modern websites that look great and turn visitors into customers.", "icon": "globe" },
-    { "slug": "custom-software", "title": "Custom Software Development", "description": "Software built around the way your business actually works.", "icon": "code" },
-    { "slug": "automation", "title": "Business Automation", "description": "Automate repetitive tasks so your team can focus on what matters.", "icon": "zap" },
-    { "slug": "desktop-apps", "title": "Desktop Applications", "description": "Reliable desktop software for everyday business operations.", "icon": "monitor" },
-    { "slug": "web-apps", "title": "Web Applications & Dashboards", "description": "Online tools and live dashboards that put your data to work.", "icon": "layout-dashboard" },
-    { "slug": "ui-ux", "title": "UI/UX Design", "description": "Clear, user-friendly interfaces that people enjoy using.", "icon": "pen-tool" },
-    { "slug": "maintenance", "title": "Software Maintenance & Support", "description": "Updates, fixes and support that keep your software running smoothly.", "icon": "wrench" }
+    {
+      "slug": "websites",
+      "title": "Website Design & Development",
+      "description": "Fast, modern websites that look great and turn visitors into customers.",
+      "icon": "globe"
+    },
+    {
+      "slug": "custom-software",
+      "title": "Custom Software Development",
+      "description": "Software built around the way your business actually works.",
+      "icon": "code"
+    },
+    {
+      "slug": "automation",
+      "title": "Business Automation",
+      "description": "Automate repetitive tasks so your team can focus on what matters.",
+      "icon": "zap"
+    },
+    {
+      "slug": "desktop-apps",
+      "title": "Desktop Applications",
+      "description": "Reliable desktop software for everyday business operations.",
+      "icon": "monitor"
+    },
+    {
+      "slug": "web-apps",
+      "title": "Web Applications & Dashboards",
+      "description": "Online tools and live dashboards that put your data to work.",
+      "icon": "layout-dashboard"
+    },
+    {
+      "slug": "ui-ux",
+      "title": "UI/UX Design",
+      "description": "Clear, user-friendly interfaces that people enjoy using.",
+      "icon": "pen-tool"
+    },
+    {
+      "slug": "maintenance",
+      "title": "Software Maintenance & Support",
+      "description": "Updates, fixes and support that keep your software running smoothly.",
+      "icon": "wrench"
+    }
   ]
 }

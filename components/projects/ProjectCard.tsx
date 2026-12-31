@@ -27,7 +27,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       href={getProjectHref(project.slug)}
       aria-label={`${project.title}, View Details`}
       aria-describedby={descriptionId}
-      className="flex h-full flex-col rounded-card bg-ink p-3 transition-[translate,box-shadow] duration-200 hover:-translate-y-1 hover:shadow-project hover:ring-2 hover:ring-accent hover:ring-inset focus-visible:-translate-y-1 focus-visible:shadow-project focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset motion-reduce:transition-none"
+      className="flex h-full flex-col rounded-card border border-card-border bg-white p-3 transition-[translate,box-shadow] duration-200 hover:-translate-y-1 hover:shadow-project hover:ring-2 hover:ring-accent hover:ring-inset focus-visible:-translate-y-1 focus-visible:shadow-project focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset motion-reduce:transition-none"
     >
       <VideoFrame
         tint={project.tint}
@@ -41,7 +41,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         {!media && project.status && (
           <span
             aria-hidden="true"
-            className="absolute inset-0 flex items-end p-5 text-40 font-extrabold text-white"
+            className="absolute inset-0 flex items-end p-5 text-40 font-heading text-white"
           >
             {project.title}
           </span>
@@ -50,15 +50,13 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <div className="flex flex-1 flex-col gap-3 px-3 pt-5 pb-3">
         <div className="flex items-center justify-between gap-3">
           <Tag>{getProjectTypeLabel(project.type)}</Tag>
-          <span className="text-13 font-medium text-muted-dark">
-            {project.status ?? project.year}
-          </span>
+          <span className="text-13 font-medium text-muted">{project.status ?? project.year}</span>
         </div>
-        <h3 className="text-22 font-extrabold text-white">{project.title}</h3>
-        <p id={descriptionId} className="text-15 leading-150 text-muted-dark">
+        <h3 className="text-22 font-heading text-ink">{project.title}</h3>
+        <p id={descriptionId} className="text-15 leading-150 text-muted">
           {project.description}
         </p>
-        <span className="mt-auto inline-flex items-center gap-2 pt-2 text-15 leading-120 font-semibold text-accent">
+        <span className="mt-auto inline-flex items-center gap-2 pt-2 text-15 leading-120 font-semibold text-ink">
           View Details
           <Icon name="arrow-right" />
         </span>

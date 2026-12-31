@@ -72,7 +72,10 @@ export function RequestForm({ formId, serviceTitles, phoneDisplay }: RequestForm
   }
 
   return (
-    <div data-theme="light" className="flex-1 rounded-card bg-white p-6 lg:rounded-card-lg lg:p-10">
+    <div
+      data-theme="light"
+      className="flex-1 rounded-card border border-border bg-white p-6 lg:rounded-card-lg lg:p-10"
+    >
       {form.status === "success" ? (
         <FormSuccess
           firstName={form.firstName}
@@ -87,7 +90,7 @@ export function RequestForm({ formId, serviceTitles, phoneDisplay }: RequestForm
           onSubmit={handleFormSubmit}
           className="flex flex-col gap-5 lg:gap-6"
         >
-          <h3 id={FORM_TITLE_ID} className="text-24 font-extrabold text-ink lg:text-28">
+          <h3 id={FORM_TITLE_ID} className="text-24 font-heading text-ink lg:text-28">
             Tell us about your project
           </h3>
           <p className="text-14 text-muted lg:text-15">

@@ -11,7 +11,7 @@ export function FormErrorBanner({ phoneDisplay }: FormErrorBannerProps) {
     <div role="alert" className="flex gap-3 rounded-input bg-error-bg p-4">
       <span
         aria-hidden="true"
-        className="grid size-6 shrink-0 place-items-center rounded-full bg-error text-14 leading-100 font-extrabold text-white"
+        className="grid size-6 shrink-0 place-items-center rounded-full bg-error text-14 leading-100 font-semibold text-white"
       >
         !
       </span>
@@ -45,7 +45,7 @@ export function FormSuccess({ firstName, phoneDisplay, headingRef, onReset }: Fo
       <h3
         ref={headingRef}
         tabIndex={-1}
-        className="text-28 font-extrabold text-ink focus-visible:outline-none"
+        className="text-28 font-heading text-ink focus-visible:outline-none"
       >
         {`Thanks, ${firstName}! Your request is in.`}
       </h3>
