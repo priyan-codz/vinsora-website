@@ -30,7 +30,7 @@ Each project has its own detail page: video, overview, problem and solution, fea
 The website is BUILT and passed all 4 review rounds (see review-report.md). The client approved the Figma design on 2026-11-20. Stack: Next.js 16 (App Router, TypeScript) + Tailwind 4, Formspree, ready for Vercel. Lint, typecheck, 21 tests and build all pass.
 
 ### Version control
-- GitHub: https://github.com/priyan-codz/vinsora-website (PRIVATE), remote `origin`, chosen by the user on 2026-12-31. The newest work is on branch `remake-project-videos`; `main` is older until it is merged. The earlier copy is Priyadharshan-proz/vinsora-website, remote `old-origin`, no longer updated.
+- GitHub: https://github.com/priyan-codz/vinsora-website (PRIVATE), remote `origin`, chosen by the user on 2026-12-31. `main` holds the newest work (`remake-project-videos` was merged into it on 2026-12-31). The earlier copy is Priyadharshan-proz/vinsora-website, remote `old-origin`, no longer updated.
 - Hand over to the client by adding them as a collaborator, or with GitHub Settings → Transfer.
 - The 4 old source projects (formerly `_repos/`) were moved to `my-saas\_old-project-repos` (outside this folder). They have no GitHub remote, so that folder may be the only copy.
 - Not in git (see .gitignore): node_modules, .next, .env*.local, review/shots, and the video tools' rebuildable output (`_tools/video/build*`, `stills`, `public`, `out`).
