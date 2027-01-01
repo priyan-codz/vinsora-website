@@ -59,7 +59,8 @@ The website is BUILT and passed all 4 review rounds (see review-report.md). The 
 - Privacy page added at /privacy (text in `config/privacy.json`, a draft for the user to approve). The form and footer link to it. The unlinked "Terms" text was removed from the footer.
 - Sirpi added as a project with `"status": "In progress"`. A project with a status and no video shows its name instead of a play button, and has no video section. The client's personal name, the exact platform and the tools are left out until the user confirms them.
 - IronForge and UrbanBites were re-recorded because their photos had failed to load. Capture configs can now list `images: { deadPhotoId: livePhotoId }`, and `record.mjs` prints MISSING IMAGE when a photo fails: check for that before rendering. The 4 dead Unsplash photos are swapped only in the recordings, not in the old source projects. The fixed videos were published to the site on 2026-12-31 (covers taken at 1.45 s and 3.2 s, set by hand after `encode-web.sh`, because its default 2.4 s lands mid-scroll).
-- Open question: `DetailCta.tsx` promises "a fixed quote within one business day". The user has not confirmed this.
+- `DetailCta.tsx` promises "a fixed quote within one business day". The user confirmed on 2027-01-01 that the team can do this: keep it.
+- The name "Gearhead Auto Services" is visible in the Invoice System video and cover. The user confirmed on 2027-01-01 that this is fine to show publicly: keep the project.
 
 ### Update 2026-12-31 (parent company and Kollywood Games)
 - VINSORA is a service company under **Bilet Kollywood Games Private Limited** (kollywoodgames.com). Text and links live in `parent` in `config/company.json`. Shown in the desktop header, the mobile hero, the "Part of Bilet Kollywood Games." homepage section (`ParentCompany.tsx`, which also promotes the game) and the footer.
@@ -87,11 +88,11 @@ The website is BUILT and passed all 4 review rounds (see review-report.md). The 
 ### Online (2027-01-01)
 - Live at https://vinsora-website-three.vercel.app (Vercel team `vinsora`, project `vinsora-website`, set up by the user). It is public and opens without a sign-in. It was put online so the user can show it to their head.
 - It is connected to GitHub, so pushing to `main` should update the live site. Ask before pushing. Vercel's free plan only deploys commits whose author is the Vercel owner, so commits here must be authored as priyan-codz (375462384+priyan-codz@users.noreply.github.com). The computer's global Git name is Priyadharshan-proz, and a commit with that author was blocked on 2027-01-01.
-- All pages and all 5 project videos were checked on the live link. The contact form still needs the Formspree ID in Vercel.
+- All pages and all 5 project videos were checked on the live link. The contact form is connected (2027-01-01): Formspree form "VINSORA website", ID xgayqdqv, in the user's own Formspree account, set in Vercel as NEXT_PUBLIC_FORMSPREE_ID and in `.env.local`. A test message sent by script from the live site reached Formspree with every field, but its Formshield filter put it in Spam (made-up example.com address). The user then sent a real message from the live site and confirmed it arrived in their inbox, so the form works end to end. The account is on a Business trial until 2027-01-15, then the free plan allows 50 messages a month: check the form again after that date. Vercel asks the user for an emailed code before a manual redeploy.
 
 ### Still placeholders / to do before launch
 1. DONE 2026-11-21: phone "+91 73396 63729" (tel:+917339663729) added to config/company.json. The form's receiving email was changed on 2027-01-01 to the user's own priyadharshan@kollywoodgames.com; they chose it over support@kollywoodgames.com. The site code doesn't use the email; Formspree delivers to the email its form is registered with.
-2. Formspree: create a form that sends to priyadharshan@kollywoodgames.com (the user signs up and verifies that inbox), then put its ID in `.env.local` and in Vercel env vars as NEXT_PUBLIC_FORMSPREE_ID. Not done yet, so the form shows its error state until then.
+2. DONE 2027-01-01: Formspree is connected, see "Online" above.
 3. Optional: live URLs (`liveUrl`), screenshots, results and timelines for projects, a favicon, and a Terms page.
 4. Ironforge/kari-motors/urbanbites videos were made by the video workflow. Any new project = a folder of videos plus a config entry.
 
