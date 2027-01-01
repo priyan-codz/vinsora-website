@@ -86,7 +86,7 @@ The website is BUILT and passed all 4 review rounds (see review-report.md). The 
 
 ### Online (2027-01-01)
 - Live at https://vinsora-website-three.vercel.app (Vercel team `vinsora`, project `vinsora-website`, set up by the user). It is public and opens without a sign-in. It was put online so the user can show it to their head.
-- It is connected to GitHub, so pushing to `main` should update the live site. Ask before pushing.
+- It is connected to GitHub, so pushing to `main` should update the live site. Ask before pushing. Vercel's free plan only deploys commits whose author is the Vercel owner, so commits here must be authored as priyan-codz (375462384+priyan-codz@users.noreply.github.com). The computer's global Git name is Priyadharshan-proz, and a commit with that author was blocked on 2027-01-01.
 - All pages and all 5 project videos were checked on the live link. The contact form still needs the Formspree ID in Vercel.
 
 ### Still placeholders / to do before launch
