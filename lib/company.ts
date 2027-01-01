@@ -45,7 +45,6 @@ export type Company = {
     phone: string;
     phoneLink: string;
     whatsapp: string;
-    ownerEmail: string;
     address: {
       lines: string[];
       full: string;

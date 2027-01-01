@@ -84,9 +84,14 @@ The website is BUILT and passed all 4 review rounds (see review-report.md). The 
 - 3D display: the user disliked the lime turntable under it and asked for a stable, fixed frame that keeps the 3D effect. A grey rounded frame was tried and felt "cut in a square", so there is no box: the side websites fade out into the white page with a soft mask. It has no swaying and no mouse tilt. The panels only move when turning to the next website (every 4.5 s, or by drag, swipe or arrows). Do not bring back the lime disc or the sway.
 - The user approved this look on 2026-12-31, and it was merged into `main` at their request. The earlier dark design is commit `fc2dc67`.
 
+### Online (2027-01-01)
+- Live at https://vinsora-website-three.vercel.app (Vercel team `vinsora`, project `vinsora-website`, set up by the user). It is public and opens without a sign-in. It was put online so the user can show it to their head.
+- It is connected to GitHub, so pushing to `main` should update the live site. Ask before pushing.
+- All pages and all 5 project videos were checked on the live link. The contact form still needs the Formspree ID in Vercel.
+
 ### Still placeholders / to do before launch
-1. DONE 2026-11-21: phone "+91 73396 63729" (tel:+917339663729) and owner email starlinegk@gmail.com added to config/company.json. The site code doesn't use the email; Formspree delivers to the email its form is registered with.
-2. Formspree: create a form with the owner email (starlinegk@gmail.com), then put its ID in `.env.local` and in Vercel env vars as NEXT_PUBLIC_FORMSPREE_ID. Not done yet, so the form shows its error state until then.
+1. DONE 2026-11-21: phone "+91 73396 63729" (tel:+917339663729) added to config/company.json. The form's receiving email was changed on 2027-01-01 to the user's own priyadharshan@kollywoodgames.com; they chose it over support@kollywoodgames.com. The site code doesn't use the email; Formspree delivers to the email its form is registered with.
+2. Formspree: create a form that sends to priyadharshan@kollywoodgames.com (the user signs up and verifies that inbox), then put its ID in `.env.local` and in Vercel env vars as NEXT_PUBLIC_FORMSPREE_ID. Not done yet, so the form shows its error state until then.
 3. Optional: live URLs (`liveUrl`), screenshots, results and timelines for projects, a favicon, and a Terms page.
 4. Ironforge/kari-motors/urbanbites videos were made by the video workflow. Any new project = a folder of videos plus a config entry.
 
@@ -102,7 +107,7 @@ _Earlier status (design phase), kept for history:_ Figma design v2 (VINSORA bran
 - Page title: "VINSORA | Websites, Software & Business Automation". The meta description is in the config.
 - Keep the address exactly as given ("SF No 164/4A, Site No 4", with no full stops). The user declined the grammar fix.
 - LinkedIn link is the personal profile linkedin.com/in/vigneshwaran0 (user confirmed). It opens in a new tab.
-- Phone: +91 73396 63729. Owner email: starlinegk@gmail.com (both in config, added 2026-11-21).
+- Phone: +91 73396 63729 (in config). Form messages go to priyadharshan@kollywoodgames.com. Never put this email in config/company.json: that file ends up in the public JavaScript. `ownerEmail` was removed from it on 2027-01-01 for this reason.
 - Use the user's About, Vision, Mission and Values text word for word. The service one-liners and meta description were written by Claude and approved by the user.
 - 7 services, which also set the project filter types: Website Design & Development, Custom Software Development, Business Automation, Desktop Applications, Web Applications & Dashboards, UI/UX Design, Software Maintenance & Support.
 - Ask the user every decision as clickable choices, not as typed A/B/C text.
